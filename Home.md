@@ -1,7 +1,7 @@
 Welcome to the project-kernelcrew wiki!
 
 
-Date: 30 Jan 2025
+Date: 30 Jan 2025, 
 Meeting with the Project Manager(Krish):
  - Check on for updates
  - What did you work on?
