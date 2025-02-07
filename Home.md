@@ -2,8 +2,9 @@
 # Meeting Notes:
 
 
-## Meeting with the Project Manager(Krish)
+## Meeting with the Project Manager(Krish):
 ### Date: 30 January 2025
+
  - Check on for updates
  - What did you work on?
  - What work was successfully completed?
@@ -64,4 +65,87 @@
  - next week:
      - object oriented analysis
      - milestone pp2 due dates
+
+
+
+
+
+## Meeting with the Project Manager(Krish):
+### Date: 6 February 2025
+
+ - Clarifications regarding process of how, what, what not to include in the wiki
+ - Complete ~(>40%) of requirements for the project due next friday(the 40% should be marked "To Be Completed")
+ - Everyone should participate for creating issues
+ - CRC cards, Issues later on
+ - Storyboard Sequences
+ - Give more focus on "Task Estimation"
+ - Make the Ticket Sizes as a Fibonacci Sequence
+ - Breakdown/Create Sub-issues for bigger issues
+ - TASK: setup the project, issues, milestone(under every issues) --> ~40%
+ - Dont map one issue to one requirement(bad practice)
+ - Keep atleast one requirement per user story
+ - Current requirements are good, just break down its requirements/acceptance criteria into sub-issues
+ - UI mockup(static UI screens), general flow(story board) has to be completed
+ - TASK: add wireframes(arrows) for what point to what screen
+     - If I click on image, does it take me to image?
+ - TASK: properly organize/structure the UI screens
+ - Object Oriented analysis
+ - mention contributions for every member
+     - in meeting notes in standup style
+ - individual task and peer review form:
+     - rate other team members using the (anonymous)assessment form regarding contribution
+
+Insights on PP3
+ - UML should be done
+ - coding document = 40% need to be coded up
+ - pref 1-2 features
+ - knock off many features documentation
+
+
+
+
+
+ - Write tests
+     - Give same weight as code
+ - Tests should atleast include major methods, classes
+
+req may change
+mocking = cant test a database
+unit tests = block
+end to end tests = tests entire flow(have to include db) - need to mock what 
+dont test in prod
+TDD = not required, not suggested
+
+dont test getters, setters
+like test login functions, listeners
+
+not all to be tested
+if function imp enough
+if it rejects bad values, make full proof using tests
+dont allocate too much time to tests(40-50%)
+
+-------------
+sprint planning
+(not PP3, post PP3, for PP4) agile, plan for future, take certain fetaure to be implemented
+planning, whats everyone doing/will be expected to do
+----------------
+
+(PP3)
+midway demo
+demo the 40%
+1-2 features complete
+retrospective - what went wrong, what we could change/improved - will involve a detailed meeting
+
+halfway
+40% requirement
+addressing feedback from PP2 - (storyboard sequences, issues not properly broken down)
+
+
+
+
+
+
+
+
+
 
