@@ -95,57 +95,58 @@
  - individual task and peer review form:
      - rate other team members using the (anonymous)assessment form regarding contribution
 
-Insights on PP3
- - UML should be done
- - coding document = 40% need to be coded up
- - pref 1-2 features
- - knock off many features documentation
+ - Insights on PP3
+     - UML should be done
+     - coding document = 40% need to be coded up
+     - pref 1-2 features
+     - knock off many features documentation
+
+ - Allowed to change the requirements in future
+ - mocking
+     - cant test a database
+
+ - Regarding Tests:
+     - Write tests
+         - Give same weight as code
+     - Tests should atleast include major methods, classes
+     - Types of Tests:
+         - Unit Tests
+             - test code blocks
+         - End to End Tests
+             - Test entire flow
+                 - Needs to include db
+                 - Need to mock what
+
+ - TIPS: NEVER TEST IN PRODUCTION
+ - TDD = not required, not suggested
+
+ - Regarding Tests:
+     - dont test getters, setters
+     - test login functions, listeners, big functions
+     - not everything needs to be tested
+         - test only if function is imp enough
+     - check if it rejects bad values, make full proof using tests
+     - dont allocate too much time to tests
+         - keep it about half the time/efforts(40-50%)
 
 
+ - Sprint planning
+ - Regarding post PP3(for PP4)
+     - agile, plan for future, take certain feature to be implemented
+     - planning, whats everyone doing/will be expected to do
 
 
+ - Back to PP3
+     - midway demo
+     - demo the 40%
+     - 1-2 features complete
+     - Retrospective
+         - what went wrong
+         - what we could change/improved
+         - will involve a detailed meeting
 
- - Write tests
-     - Give same weight as code
- - Tests should atleast include major methods, classes
-
-req may change
-mocking = cant test a database
-unit tests = block
-end to end tests = tests entire flow(have to include db) - need to mock what 
-dont test in prod
-TDD = not required, not suggested
-
-dont test getters, setters
-like test login functions, listeners
-
-not all to be tested
-if function imp enough
-if it rejects bad values, make full proof using tests
-dont allocate too much time to tests(40-50%)
-
--------------
-sprint planning
-(not PP3, post PP3, for PP4) agile, plan for future, take certain fetaure to be implemented
-planning, whats everyone doing/will be expected to do
-----------------
-
-(PP3)
-midway demo
-demo the 40%
-1-2 features complete
-retrospective - what went wrong, what we could change/improved - will involve a detailed meeting
-
-halfway
-40% requirement
-addressing feedback from PP2 - (storyboard sequences, issues not properly broken down)
-
-
-
-
-
-
-
-
-
+ - Halfway in PP3
+     - 40% requirement
+     - Addressing feedback from PP2
+     - storyboard sequences, issues not properly broken down
 
