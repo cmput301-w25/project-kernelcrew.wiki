@@ -150,3 +150,12 @@
      - Addressing feedback from PP2
      - storyboard sequences, issues not properly broken down
 
+
+
+## Team Meeting(Regarding Project Part 2):
+### Date: 12 February 2025
+
+[https://docs.google.com/document/d/16PAQB2ktJxEW8taI_GeISqv0ng_3Aopfw8ev6nUf4Us/edit?usp=sharing](https://docs.google.com/document/d/16PAQB2ktJxEW8taI_GeISqv0ng_3Aopfw8ev6nUf4Us/edit?usp=sharing)
+
+
+
