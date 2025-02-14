@@ -29,11 +29,11 @@ Similar to the Mood Event Page, however fields will be pre-filled.
 
 This is the dialog to show when trying to delete a mood event.
 
+![Image](https://github.com/user-attachments/assets/e1ba6a84-381c-4d6b-be4e-4c618eb3566e)
+
 ## Cancel Mood Event Adding or Editing Confirmation Dialog
 
 <img width="660" alt="image" src="https://github.com/user-attachments/assets/7288cb40-905d-49fb-a7ce-8f48fdedfec5" />
-
-![Image](https://github.com/user-attachments/assets/e1ba6a84-381c-4d6b-be4e-4c618eb3566e)
 
 ## Offline Edits Confirmation
 ![image](https://github.com/user-attachments/assets/bbacc0d1-64a8-422e-9338-04f160c9a27c)
