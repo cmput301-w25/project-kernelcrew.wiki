@@ -156,4 +156,59 @@ Classes responsible for driving the UI. (Activities, Fragments, Adapters, etc.)
 **Collaborators**: MoodCollection, FilterFragment, Followers/Following Manager 
 
 
-## CRC Cards for Geolocation/Maps and Offline Behaviour - https://docs.google.com/document/d/1jXcK9LPM73ruNYYe9iJKGT481-uoy7ehV_xItR4hQv4/edit?usp=sharing
+## CRC Cards for Geolocation/Maps and Offline Behaviour
+
+Data Classes:
+
+Class: MapSelection
+Responsibility: Stores the participant’s specified map type, either a map of the mood events (showing their
+emotional states) from the participant’s filtered mood history list (that have locations), or a map of the mood events (showing their emotional states and the username) from the participant’s filtered mood following list (that have locations), or a map of the most recent mood event of every participant (showing their emotional states) if the event has a location and is within 5 km of the participant’s current location.
+Collaborators: EventsMap
+
+Class: DefaultMap
+Responsibility: Gets Google maps data from Google Maps API.
+Collaborators: EventsMap
+
+Class: EventsMap
+Responsibility: Overlays the coordinates of each mood event with the default map. Does not work if the user is offline.
+Collaborators: DefaultMap, CurrentFiltersMoodHistoryList, CurrentFiltersMoodFollowingList, MapSelection
+DB Classes:
+
+Class: EventsMapCollection
+Responsibility: Manages the events currently stored on the map in the database.
+Collaborators: EventsMap
+Fragments:
+
+Class: EventMapFragment
+Responsibility: Displays mood events map.
+Collaborators: EventsMapCollection, EventsMap
+
+Filtering:
+
+Data Classes:
+
+Class: CurrentFiltersMoodHistoryList
+Responsibility: Store current filters of mood history list.
+Collaborators: EventsMap
+
+Class: CurrentFiltersMoodFollowingList
+Responsibility: Store current filters of mood following list.
+Collaborators: EventsMap
+
+Offline Behaviour: 
+
+Data Classes:
+
+Class: ConnectionStatus
+Responsibility: Stores the user’s online/offline status.
+Collaborators: OfflineDialogFragment, OnlineDialogFragment
+Fragments:
+
+Class: OfflineDialogFragment \
+Responsibility: Dialog which lets the user know they are offline. \
+Collaborators: ConnectionStatus
+
+Class: OnlineDialogFragment
+Responsibility: Dialog which lets the user know they are online.
+Collaborators: ConnectionStatus
+
