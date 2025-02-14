@@ -156,6 +156,8 @@ Classes responsible for driving the UI. (Activities, Fragments, Adapters, etc.)
 **Collaborators**: MoodCollection, FilterFragment, Followers/Following Manager 
 
 
+
+
 ## CRC Cards for Geolocation/Maps and Offline Behaviour
 
 # Data Classes:
@@ -185,7 +187,10 @@ emotional states) from the participant’s filtered mood history list (that have
 **Responsibility**: Displays mood events map.  
 **Collaborators**: EventsMapCollection, EventsMap
 
-# Filtering:
+
+
+
+## Filtering:
 
 # Data Classes:
 
@@ -197,7 +202,11 @@ emotional states) from the participant’s filtered mood history list (that have
 **Responsibility**: Store current filters of mood following list.  
 **Collaborators**: EventsMap
 
-# Offline/Online Status:
+
+
+
+
+## Offline/Online Status:
 
 # Data Classes:
 
