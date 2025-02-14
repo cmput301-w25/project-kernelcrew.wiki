@@ -59,10 +59,25 @@ Classes responsible for managing changes to db collections.
 **Responsibility**: Manages the data if the user goes offline \
 **Collaborators**: ConnectionStatus
 
+**Class**: AuthManger \
+**Responsibility**: Handles authenticating the user, validating credentials, and manages salting new information. Also could handle sessions so that user is not required to login every time they open the application. Also populates/creates a user class possibly with required info? \
+**Collaborators**: User
 
 # UI Classes
 
 Classes responsible for driving the UI. (Activities, Fragments, Adapters, etc.)
+
+**Class**: InitialScreen \
+**Responsibility**: Simply displays options to either SignInScreen or SignUpScreen. \
+**Collaborators**: SignInScreen, SignUpScreen
+
+**Class**: SignInScreen \
+**Responsibility**: Allows the user to sign in. Lets the user input a username/email and if there is a “@” symbol, it decides whether to label it as a username or an email address and invokes the correct method to Authenticate. \
+**Collaborators**: NavigationController, AuthManager
+
+**Class**: SignUpScreen \
+**Responsibility**: Takes inputs from the user and on click of the sign up button. \
+**Collaborators**: NavigationController, AuthManager
 
 **Class**: CreateMoodEventActivity \
 **Responsibility**: Manages the page which is used to create a new mood event \
