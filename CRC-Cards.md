@@ -205,13 +205,5 @@ emotional states) from the participant’s filtered mood history list (that have
 **Responsibility**: Stores the user’s online/offline status. \
 **Collaborators**: OfflineDialogFragment, OnlineDialogFragment
 
-# Fragments:
 
-**Class**: OfflineDialogFragment \
-**Responsibility**: Dialog which lets the user know they are offline. \
-Collaborators: ConnectionStatus
-
-**Class**: OnlineDialogFragment \
-**Responsibility**: Dialog which lets the user know they are online. \
-**Collaborators**: ConnectionStatus
 
