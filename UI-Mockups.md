@@ -1,9 +1,6 @@
-# Login UI
+# Login Authentication
 
 <img width="1219" alt="image" src="https://github.com/user-attachments/assets/246ddb47-b76f-4a61-8374-2ef09f2991c9" />
-
-
-
 
 # Mood Event Form
 
@@ -33,3 +30,20 @@ Similar to the Mood Event Page, however fields will be pre-filled.
 This is the dialog to show when trying to delete a mood event.
 
 ![Image](https://github.com/user-attachments/assets/e1ba6a84-381c-4d6b-be4e-4c618eb3566e)
+
+## Mood Maps
+<img width="1466" alt="image" src="https://github.com/user-attachments/assets/2fe8588f-97f7-4c39-917b-325910f97843" />
+
+## User Profile, Mood History, Mood Following List, New Follow Request, Unfollow Confirmation Dialog
+<img width="1478" alt="image" src="https://github.com/user-attachments/assets/bfdb4636-a6af-4dcc-a343-a8832567bf25" />
+
+## Mood Feed Screen
+<img width="560" alt="image" src="https://github.com/user-attachments/assets/ccb63843-2288-4c3f-a1c0-d4385e8d4aeb" />
+
+## Filters
+
+<img width="593" alt="image" src="https://github.com/user-attachments/assets/6fccafa6-42d2-4649-996b-a4b3cba815b3" />
+
+## General Offline Dialogs
+<img width="875" alt="image" src="https://github.com/user-attachments/assets/42039fba-fc37-4c05-b7a4-d2921f5f35e1" />
+
