@@ -193,7 +193,7 @@
 * add a combined legend for wiki for story points, and risk: mapping p0 to high risk, p1 to medium risk, p2-low risk - Siddhant and Aditya
 * add 40% requirements for project part 3 to ToDo list- group call with everyone
 
-## Group call with everyone at 4pm to make sure we're good
+## Group call with everyone at 4pm Friday the 13th to make sure we're good
 #
 
 
