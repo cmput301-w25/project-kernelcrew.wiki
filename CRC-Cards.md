@@ -80,7 +80,7 @@ Classes responsible for managing changes to db collections.
 **Responsibility**: Manages the number of users in firebase  
 **Collaborators**: User
 
-**Class**: Followers/Following Manager  
+**Class**: FollowersFollowingManager  
 **Responsibility**: Manages the list of number of followers/following of user in firebase  
 **Collaborators**: User
 
@@ -126,15 +126,15 @@ Classes responsible for driving the UI. (Activities, Fragments, Adapters, etc.)
 
 **Class**: UserProfileActivity  
 **Responsibility**: Manages the user profile page  
-**Collaborators**: User, User Collection, MoodHistoryFragment, MoodCollection, Followers/FollowingFragment
+**Collaborators**: User, User Collection, MoodHistoryFragment, MoodCollection, FollowersFollowingFragment
 
 **Class**: MoodHistoryFragment  
 **Responsibility**: Dialog which displays list of previous mood events  
 **Collaborators**: Mood History, MoodCollection
 
-**Class**: Followers/FollowingFragment  
+**Class**: FollowersFollowingFragment  
 **Responsibility**: Dialog which displays list of previous mood events, allows navigation to other users
-**Collaborators**: User, UserCollection, Followers/Following Manager
+**Collaborators**: User, UserCollection, FollowersFollowing Manager
 
 **Class**: SearchFragment  
 **Responsibility**: Dialog which displays a search bar for filtering mood history, passes results back to it  
@@ -174,7 +174,7 @@ Classes responsible for driving the UI. (Activities, Fragments, Adapters, etc.)
 
 **Class**: ParticipantsMapActivity  
 **Responsibility**:  Displays other users mood events on a map. Toggle between “My Moods,” “Most recent participants’ moods,” “My following list.”
-**Collaborators**: MoodCollection, FilterFragment, Followers/Following Manager 
+**Collaborators**: MoodCollection, FilterFragment, FollowersFollowing Manager 
 
 
 **Class**: EventMapFragment  
