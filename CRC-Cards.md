@@ -23,7 +23,7 @@ All for classes which may end up being stored in the DB.
 **Collaborators**: Map
 
 **Class**: User \
-**Responsibility**: Contains username, followers/following and Mood History
+**Responsibility**: Contains username, followers/following and Mood History \
 **Collaborators**: Mood, Follower/Following
 
 # DB Model Classes
