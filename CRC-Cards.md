@@ -30,6 +30,10 @@ All for classes which may end up being stored in the DB.
 **Responsibility**: Profile details such as username, profile analytics, count and the list of followers/following and recent mood events \
 **Collaborators**: User, Mood
 
+**Class**: Mood History \
+**Responsibility**: Allows user to view previous mood events. Search and filter mood events. \
+**Collaborators**: Mood, User, User Profile
+
 # DB Model Classes
 
 Classes responsible for managing changes to db collections.
