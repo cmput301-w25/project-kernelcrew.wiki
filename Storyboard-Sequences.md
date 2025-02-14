@@ -76,7 +76,7 @@ When launching the app, a user may create a new account or sign in with an exist
 
 The user can access their profile page to review their unique username from the home page.
 
-# Profile, Followers and Mood History
+# Profile, Followers and My Mood History
 
 <img width="767" alt="image" src="https://github.com/user-attachments/assets/d16ef90b-fc8e-46e8-90e6-2b6ca8f2ea9f" />
 
@@ -84,21 +84,17 @@ Users can view their followers and all the other users they follow from their pr
 
 If a user has received a follow request, they must accept that request before the requester can follow them (US 05.02.01).
 
-# Changes in connectivity
-
-![image](https://github.com/user-attachments/assets/b0169ca4-e360-46a7-b283-7792f073a57f)
-
-If the user is offline, they will be shown a dialog warning them of that (US 07.01.01).
-
-# My Mood History
-
-<my mood history story>
-
 Users can view their own mood history in reverse chronological order on the my mood history page (US 04.01.01).
 
 In the my mood history page, users can filter the mood events by date, emotional state and reason (US 04.02.01, US 04.03.01, US 04.04.01).
 
 Clicking on a mood event, users can view all the details for that event (US 01.04.01).
+
+# Changes in connectivity
+
+![image](https://github.com/user-attachments/assets/b0169ca4-e360-46a7-b283-7792f073a57f)
+
+If the user is offline, they will be shown a dialog warning them of that (US 07.01.01).
 
 # Mood Event Feed
 
