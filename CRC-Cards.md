@@ -147,10 +147,6 @@ Classes responsible for driving the UI. (Activities, Fragments, Adapters, etc.)
 **Responsibility**: Dialog which displays list of previous mood events, allows navigation to other users
 **Collaborators**: User, UserCollection, Followers/Following Manager
 
-**Class**: MoodHistoryFragment  
-**Responsibility**: Dialog which displays list of previous mood events  
-**Collaborators**: Mood History, MoodCollection
-
 **Class**: SearchFragment  
 **Responsibility**: Dialog which displays a search bar for filtering mood history, passes results back to it  
 **Collaborators**: Mood, MoodHistoryFragment, EmotionalState
@@ -170,10 +166,6 @@ Classes responsible for driving the UI. (Activities, Fragments, Adapters, etc.)
 **Class**: DisplayFilteredMoodFragment  
 **Responsibility**: Dialog in which user can view the filtered moods as a list  
 **Collaborators**: Mood, SearchFragment, CreateMoodEventActivity, MoodHistoryFragment, UserProfileActivity, MoodDetailsFragment, Filter, MoodDetailsFragment
-
-**Class**: UnsavedChangesDialogFragment  
-**Responsibility**: Dialog shown when user attempts to leave an edit screen with unsaved changes.  
-**Collaborators**: EditMoodEventActivity
 
 **Class**: UnsavedChangesDialogFragment  
 **Responsibility**: Dialog shown when user attempts to leave an edit screen with unsaved changes.  
