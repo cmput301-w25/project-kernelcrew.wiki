@@ -34,6 +34,11 @@ All for classes which may end up being stored in the DB.
 **Responsibility**: Retrieves previous mood events of the user. Search and filter mood events. \
 **Collaborators**: Mood, User, User Profile
 
+**Class**: Mood Feed \
+**Responsibility**: Responsible for displaying feed of moods (default sorted by most recent first) \
+**Collaborators**: Mood, User
+
+
 # DB Model Classes
 
 Classes responsible for managing changes to db collections.
