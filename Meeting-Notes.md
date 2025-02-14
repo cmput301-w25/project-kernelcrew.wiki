@@ -170,6 +170,24 @@
  - Milestone Project Part 3 (at least 40% requirements mapped)
 
 
+## Team Meeting With Krish(Regarding Project Part 2):
+### Date: 13 February 2025
+
+- Krish looked at our Figma
+- our requirements aren't broken down enough
+- recommendations: 
+
+- priority with the risk levels should be mapped on the repo itself instead of a google doc
+- create a nice homepage for wiki, have embedded links in the homepage to all components of our project, structure it in a way that's easy for us to refer back to it for part 3
+- we need to submit a screenshot of the figma as a storyboard and UI mockups for part 2 instead of submitting the link because that's how it will be marked
+- clean up the figma storyboard
+- project part 3 is due March 7, make sure to start early
+- divy up coding tasks among ourselves
+- make sure to say who's working on what for the future parts (part 3 onwards) 
+# ****To do before Friday 5pm:
+- finish storypointing everything, clean up wiki, CRC cards, clean up figma stuff, take a screenshot of figma when done and upload to wiki, seperate out UI mockups and the storyboard sequences 
+
+
  - CRC Cards
      - How granular should they be?
          - UI
