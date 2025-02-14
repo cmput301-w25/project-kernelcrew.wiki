@@ -185,13 +185,13 @@
 - divy up coding tasks among ourselves
 - make sure to say who's working on what for the future parts (part 3 onwards) 
 # To do before Friday 5pm:
-* finish storypointing everything
-* clean up wiki, CRC cards
-* clean up figma stuff
-* take a screenshot of figma when done and upload to wiki
-* seperate out UI mockups and the storyboard sequences
-* add legend to wiki for priority and risk: mapping p0 to low risk, p1-medium
 
+* finish storypointing everything - everyone does their own sections
+* CRC cards - Taha
+* seperate out UI mockups on figma and take a screenshot of figma when done and upload to wiki- Anton and Jamie
+* seperate out storyboard sequences - Aidan
+* add a combined legend for wiki for story points, and risk: mapping p0 to high risk, p1 to medium risk, p2-low risk - Siddhant and Aditya
+* add 40% requirements for project part 3 to ToDo list- group call with everyone
 #
 
 
