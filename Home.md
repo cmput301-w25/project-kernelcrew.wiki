@@ -1,4 +1,4 @@
-# Welcome to the project-kernelcrew wiki!
+# Welcome to the Kernel Crew's wiki!
 
 ---
 
