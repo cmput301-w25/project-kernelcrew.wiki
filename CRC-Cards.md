@@ -158,7 +158,7 @@ Classes responsible for driving the UI. (Activities, Fragments, Adapters, etc.)
 
 ## CRC Cards for Geolocation/Maps and Offline Behaviour
 
-Data Classes:
+# Data Classes:
 
 Class: MapSelection
 Responsibility: Stores the participant’s specified map type, either a map of the mood events (showing their
@@ -172,20 +172,22 @@ Collaborators: EventsMap
 Class: EventsMap
 Responsibility: Overlays the coordinates of each mood event with the default map. Does not work if the user is offline.
 Collaborators: DefaultMap, CurrentFiltersMoodHistoryList, CurrentFiltersMoodFollowingList, MapSelection
-DB Classes:
+
+# DB Classes:
 
 Class: EventsMapCollection
 Responsibility: Manages the events currently stored on the map in the database.
 Collaborators: EventsMap
-Fragments:
+
+# Fragments:
 
 Class: EventMapFragment
 Responsibility: Displays mood events map.
 Collaborators: EventsMapCollection, EventsMap
 
-Filtering:
+# Filtering:
 
-Data Classes:
+# Data Classes:
 
 Class: CurrentFiltersMoodHistoryList
 Responsibility: Store current filters of mood history list.
@@ -195,14 +197,15 @@ Class: CurrentFiltersMoodFollowingList
 Responsibility: Store current filters of mood following list.
 Collaborators: EventsMap
 
-Offline Behaviour: 
+# Offline Behaviour: 
 
-Data Classes:
+# Data Classes:
 
 Class: ConnectionStatus
 Responsibility: Stores the user’s online/offline status.
 Collaborators: OfflineDialogFragment, OnlineDialogFragment
-Fragments:
+
+# Fragments:
 
 Class: OfflineDialogFragment \
 Responsibility: Dialog which lets the user know they are offline. \
