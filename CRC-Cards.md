@@ -88,7 +88,7 @@ Classes responsible for managing changes to db collections.
 **Responsibility**: Manages the data if the user goes offline  
 **Collaborators**: ConnectionStatus
 
-**Class**: AuthManger  
+**Class**: AuthManager  
 **Responsibility**: Handles authenticating the user, validating credentials, and manages salting new information. Also could handle sessions so that user is not required to login every time they open the application. Also populates/creates a user class possibly with required info  
 **Collaborators**: User
 
