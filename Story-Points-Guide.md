@@ -1,5 +1,5 @@
 
-# Legend to map story points to corresponding risk levels.
+# Risk Level Mapping
  - It helps categorize project requirements based on their estimated complexity and associated risk.
 
 | Story Point | Risk Level/Priority |
