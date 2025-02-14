@@ -1,3 +1,9 @@
+# Project Part 2 - Figma UI
+
+<img width="1388" alt="image" src="https://github.com/user-attachments/assets/18f3dc3d-760e-4f19-8675-3d11ab66b584" />
+
+
+
 # Create Mood Event
 
 <img width="515" alt="image" src="https://github.com/user-attachments/assets/6facd2b0-21a1-4f74-8696-89e2afb5535c" />
@@ -33,3 +39,8 @@ A mood event can be deleted by viewing the event and then pressing "delete". Thi
 When launching the app, a user may create a new account or sign in with an existing account. Part of the account is the user's unique username selected when creating an account (US 03.01.01).
 
 The user can access their profile page to review their unique username from the home page.
+
+
+
+
+
