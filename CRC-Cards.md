@@ -55,6 +55,10 @@ Classes responsible for managing changes to db collections.
 **Responsibility**: Manages the list of number of followers/following of user in firebase \
 **Collaborators**: User
 
+**Class**: OfflineManager \
+**Responsibility**: Manages the data if the user goes offline \
+**Collaborators**: ConnectionStatus
+
 
 # UI Classes
 
@@ -122,11 +126,19 @@ Classes responsible for driving the UI. (Activities, Fragments, Adapters, etc.)
 
 **Class**: OfflineDialogFragment \
 **Responsibility**:  Informs the user they have gone offline. \
-**Collaborators**: ConnectionStatus and (Background Symc Manager?)
+**Collaborators**: ConnectionStatus and OfflineManager
 
 **Class**: OnlineDialogFragment \
 **Responsibility**:  Informs the user they have gone online. \
-**Collaborators**: ConnectionStatus and (Background Symc Manager?)
+**Collaborators**: ConnectionStatus and OfflineManager
+
+**Class**: MyMoodMapActivity \
+**Responsibility**: Displays the user’s own mood events on a map. \
+**Collaborators**: ConnectionStatus and OfflineManager
+
+**Class**: ParticipantsMapActivity \
+**Responsibility**:  Displays other users mood events on a map. Toggle between “My Moods,” “Most recent participants’ moods,” “My following list.” (?) \
+**Collaborators**: MoodCollection, FilterFragment, Followers/Following Manager 
 
 
 ## CRC Cards for Geolocation/Maps and Offline Behaviour - https://docs.google.com/document/d/1jXcK9LPM73ruNYYe9iJKGT481-uoy7ehV_xItR4hQv4/edit?usp=sharing
