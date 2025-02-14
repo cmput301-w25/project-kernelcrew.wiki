@@ -42,7 +42,7 @@ This is the dialog to show when trying to delete a mood event.
 <img width="875" alt="image" src="https://github.com/user-attachments/assets/42039fba-fc37-4c05-b7a4-d2921f5f35e1" />
 
 ## Mood Maps
-<img width="1486" alt="image" src="https://github.com/user-attachments/assets/f3fd3208-4b77-4cd2-9070-a4ca5f3702a6" />
+<img width="1475" alt="image" src="https://github.com/user-attachments/assets/3ed545c1-b851-4f86-bf5f-6cb7dadf37b3" />
 
 ## User Profile, Mood History, Mood Following List, New Follow Request, Unfollow Confirmation Dialog
 <img width="1478" alt="image" src="https://github.com/user-attachments/assets/bfdb4636-a6af-4dcc-a343-a8832567bf25" />
