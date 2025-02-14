@@ -158,4 +158,72 @@
 [https://docs.google.com/document/d/16PAQB2ktJxEW8taI_GeISqv0ng_3Aopfw8ev6nUf4Us/edit?usp=sharing](https://docs.google.com/document/d/16PAQB2ktJxEW8taI_GeISqv0ng_3Aopfw8ev6nUf4Us/edit?usp=sharing)
 
 
+ - To-do Before Friday at 5pm
+     - Reorder Figma Screens
+     - Add comments to Figma Screens mapping to each requirement? - > check with Krish
+ - Finish storyboard sequence arrows
+ - Add Requirements issues to story
+     - Adding story points to issues (scheme: 1, 2, 3, 5, 8, 13, 21, 34)
+     - Adding risk level to issues (use priority instead)
+         - Eg.  Size = risk, estimate = story points. High risk = critical, Medium risk = needed, but not urgent (we can do other issues and come back later), Low risk = can be done whenever
+     - CRC Cards
+ - Milestone Project Part 3 (at least 40% requirements mapped)
+
+
+ - CRC Cards
+     - How granular should they be?
+         - UI
+         - Activities
+         - Fragments
+         - Adapters
+     - Data
+         - Users
+         - Mood Log
+         - Mood Enum
+
+ - Sample CRC:
+         - Class: ClassNameHere
+         - Responsibility: Does class things
+         - Collaborator: Class2, Class3
+
+- To ask Krish for next meeting: 
+     - Within the diagrams, reference the relevant requirements. requirement ??? should we add stories to figma as comments
+     - How granular should the sub issues be?
+     - How granular should the CRC cards be?
+
+ - CRCs
+     - Class: AuthManager
+         - Responsibility: Handles authenticating the user, validating credentials, and manages salting new information. Also could handle sessions so that user is not required to login every time they open the application. Also populates/creates a user class possibly with required info?
+         - Collaborator: User, Class3
+
+     - Class: User
+         - Responsibility: Stores the users information like name, username, email, mood history etc.
+         - Collaborator: Class2, Class3
+
+     - Class: InitialScreen
+         - Responsibility: Simply displays options to either SignInScreen or SignUpScreen.
+         - Collaborator: SignInScreen, SignUpScreen
+
+     - Class: SignInScreen
+         - Responsibility: Allows the user to sign in. Lets the user input a username/email and if there is a “@” symbol, it decides whether to label it as a username or an email address and invokes the correct method to Authenticate.
+         - Collaborator: NavigationController, AuthManager
+
+     - Class: SignUpScreen
+         - Responsibility: Takes inputs from the user and on click of the sign up button.
+         - Collaborator: NavigationController, AuthManager
+
+     - Class: NavigationController
+         - Responsibility: Navigates to the correct screens depending on button presses etc.
+         - Collaborator: ??, ??
+
+ - Section Assignments
+     - 1: Aidan
+     - 2: Aidan, Aditya
+     - 3: James
+     - 4: James, Siddhant
+     - 5: Aditya, Siddhant
+     - 6: Anton, Taha
+     - 7: Anton
+
+
 
