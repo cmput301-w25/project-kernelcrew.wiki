@@ -184,8 +184,9 @@
 - project part 3 is due March 7, make sure to start early
 - divy up coding tasks among ourselves
 - make sure to say who's working on what for the future parts (part 3 onwards) 
-# ****To do before Friday 5pm:
+# To do before Friday 5pm:
 - finish storypointing everything, clean up wiki, CRC cards, clean up figma stuff, take a screenshot of figma when done and upload to wiki, seperate out UI mockups and the storyboard sequences 
+#
 
 
  - CRC Cards
