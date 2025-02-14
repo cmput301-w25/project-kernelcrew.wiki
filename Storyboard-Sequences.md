@@ -42,7 +42,7 @@ The user can access their profile page to review their unique username from the 
 
 # Profile, Followers and Mood History
 
-<img width="520" alt="image" src="https://github.com/user-attachments/assets/0218e55a-f7f1-4912-b105-669cd8dc6ca6" />
+<img width="767" alt="image" src="https://github.com/user-attachments/assets/d16ef90b-fc8e-46e8-90e6-2b6ca8f2ea9f" />
 
 
 # Changes in connectivity
