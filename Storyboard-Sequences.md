@@ -44,12 +44,38 @@ The user can access their profile page to review their unique username from the 
 
 <img width="767" alt="image" src="https://github.com/user-attachments/assets/d16ef90b-fc8e-46e8-90e6-2b6ca8f2ea9f" />
 
+Users can view their followers and all the other users they follow from their profile page. They can unfollow specific users. The user can also see the mood histories of other specific users.
+
+If a user has received a follow request, they must accept that request before the requester can follow them (US 05.02.01).
 
 # Changes in connectivity
+
 ![image](https://github.com/user-attachments/assets/b0169ca4-e360-46a7-b283-7792f073a57f)
 
+If the user is offline, they will be shown a dialog warning them of that (US 07.01.01).
 
+# My Mood History
 
+<my mood history story>
 
+Users can view their own mood history in reverse chronological order on the my mood history page (US 04.01.01).
 
+In the my mood history page, users can filter the mood events by date, emotional state and reason (US 04.02.01, US 04.03.01, US 04.04.01).
 
+# Mood Event Feed
+
+<mood event feed story>
+
+Users can view the mood events of all the users they follow as a feed sorted in reverse chronological order (US 05.03.01).
+
+This feed can be filtered by date and emotional state (US 05.04.01, US 05.05.01).
+
+# Mood Map View
+
+<mood map view story>
+
+Users can view a map of their own mood events using the "my moods" option (US 06.02.01).
+
+Users can view a map of their following's mood events using the "my following list" option (US 06.03.01).
+
+Users can view a map of all nearby mood events (within 5km) using the "most recent participants' moods" option (US 06.04.01).
