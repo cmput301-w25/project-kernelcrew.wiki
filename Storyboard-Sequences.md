@@ -36,7 +36,7 @@
 
 # Project Part 2 - Figma UI
 
-<img width="1388" alt="image" src="https://github.com/user-attachments/assets/18f3dc3d-760e-4f19-8675-3d11ab66b584" />
+<img width="1387" alt="image" src="https://github.com/user-attachments/assets/d859c0c9-d720-42dc-99f5-69fc31708cc4" />
 
 
 
