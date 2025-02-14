@@ -1,5 +1,3 @@
-Add cards here
-
 # Data Classes
 
 All for classes which may end up being stored in the DB.
