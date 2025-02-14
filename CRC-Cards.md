@@ -1,26 +1,33 @@
 Add cards here
 
+# Data Classes
+
+All for classes which may end up being stored in the DB.
 
 **Class**: Mood \
 **Responsibility**: Store creation time, creator, emotional state, trigger, social situation, reason text, reason photo and location of a mood event \
-**Collaborators**: DateTime, User (creator), EmotionalState, SocialSituation, Photo (reason photo), Location \
+**Collaborators**: DateTime, User (creator), EmotionalState, SocialSituation, Photo (reason photo), Location
 
 **Class**: EmotionalState \
 **Responsibility**: Enum of all possible emotional states \
-**Collaborators**: Mood \
+**Collaborators**: Mood
 
 **Class**: SocialSituation \
 **Responsibility**: Enum of all possible social situations \
-**Collaborators**: Mood \
+**Collaborators**: Mood
 
 **Class**: Photo \
 **Responsibility**: Hold the image data of a photo. Implement size checking for form validation. Can be displayed by a UI class (TODO: which?) \
-**Collaborators**: Mood \
+**Collaborators**: Mood
 
 **Class**: Location \
 **Responsibility**: Geo-coordinates of a mood event which can be displayed on a map \
-**Collaborators**: Map \
+**Collaborators**: Map
 
 **Class**: User \
 **Responsibility**: TODO \
-**Collaborators**: TODO \
+**Collaborators**: TODO
+
+# UI Classes
+
+Classes responsible for driving the UI. (Activities, Fragments, Adapters, etc.)
