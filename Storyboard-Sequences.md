@@ -3,7 +3,7 @@
 [US 01.01.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#create-mood-event)
 [US 01.02.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#create-mood-event)
 [US 01.03.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#create-mood-event)
-[US 01.04.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#my-mood-history)
+[US 01.04.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#profile-followers-and-my-mood-history)
 [US 01.05.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#edit-mood-event)
 [US 01.06.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#delete-mood-event)
 
@@ -14,13 +14,13 @@
 
 [US 03.01.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#authentication-accounts-and-profile)
 
-[US 04.01.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#my-mood-history)
-[US 04.02.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#my-mood-history)
-[US 04.03.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#my-mood-history)
-[US 04.04.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#my-mood-history)
+[US 04.01.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#profile-followers-and-my-mood-history)
+[US 04.02.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#profile-followers-and-my-mood-history)
+[US 04.03.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#profile-followers-and-my-mood-history)
+[US 04.04.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#profile-followers-and-my-mood-history)
 
 [US 05.01.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#mood-map-view)
-[US 05.02.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#profile-followers-and-mood-history)
+[US 05.02.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#profile-followers-and-my-mood-history)
 [US 05.03.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#mood-event-feed)
 [US 05.04.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#mood-event-feed)
 [US 05.05.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#mood-event-feed)
