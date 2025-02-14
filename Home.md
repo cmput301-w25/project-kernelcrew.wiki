@@ -1,8 +1,9 @@
 ### Welcome to the project-kernelcrew wiki!
 
-***
+---
 
-Table of Content
+**Table of Contents**
+
 * [Meeting Notes](https://github.com/cmput301-w25/project-kernelcrew/wiki/Meeting-Notes)
 * Project Part Two
    * [CRC Cards](https://github.com/cmput301-w25/project-kernelcrew/wiki/CRC-Cards)
