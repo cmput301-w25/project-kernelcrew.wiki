@@ -112,5 +112,21 @@ Classes responsible for driving the UI. (Activities, Fragments, Adapters, etc.)
 **Responsibility**: Dialog in which user can view the filtered moods as a list \
 **Collaborators**: Mood, SearchFragment, CreateMoodEventActivity, MoodHistoryFragment, UserProfileActivity, MoodDetailsFragment, Filter, MoodDetailsFragment
 
+**Class**: UnsavedChangesDialogFragment \
+**Responsibility**: Dialog shown when user attempts to leave an edit screen with unsaved changes. \
+**Collaborators**: EditMoodEventActivity
+
+**Class**: UnsavedChangesDialogFragment \
+**Responsibility**: Dialog shown when user attempts to leave an edit screen with unsaved changes. \
+**Collaborators**: EditMoodEventActivity
+
+**Class**: OfflineDialogFragment \
+**Responsibility**:  Informs the user they have gone offline. \
+**Collaborators**: ConnectionStatus and (Background Symc Manager?)
+
+**Class**: OnlineDialogFragment \
+**Responsibility**:  Informs the user they have gone online. \
+**Collaborators**: ConnectionStatus and (Background Symc Manager?)
+
 
 ## CRC Cards for Geolocation/Maps and Offline Behaviour - https://docs.google.com/document/d/1jXcK9LPM73ruNYYe9iJKGT481-uoy7ehV_xItR4hQv4/edit?usp=sharing
