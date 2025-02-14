@@ -26,6 +26,31 @@ All for classes which may end up being stored in the DB.
 **Responsibility**: TODO \
 **Collaborators**: TODO
 
+# DB Model Classes
+
+Classes responsible for managing changes to db collections.
+
+**Class**: MoodCollection \
+**Responsibility**: Manages the mood collection in firebase \
+**Collaborators**: Mood
+
 # UI Classes
 
 Classes responsible for driving the UI. (Activities, Fragments, Adapters, etc.)
+
+**Class**: CreateMoodEventActivity \
+**Responsibility**: Manages the page which is used to create a new mood event \
+**Collaborators**: Mood, MoodCollection, MoodEventFormFragment
+
+**Class**: EditMoodEventActivity \
+**Responsibility**: Manages the page which is used to edit an existing mood event \
+**Collaborators**: Mood, MoodCollection, MoodEventFormFragment
+
+
+**Class**: MoodEventFormFragment \
+**Responsibility**: Fragment which manages the mood event form field for the CreateMoodEventActivity and EditMoodEventActivity pages \
+**Collaborators**: Mood, MoodCollection
+
+**Class**: DeleteMoodEventDialogFragment \
+**Responsibility**: Dialog which asks for confirmation before deleting the user \
+**Collaborators**: MoodCollection
