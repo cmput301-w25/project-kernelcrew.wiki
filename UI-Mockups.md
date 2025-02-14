@@ -44,7 +44,7 @@ This is the dialog to show when trying to delete a mood event.
 ## Mood Maps
 <img width="1475" alt="image" src="https://github.com/user-attachments/assets/3ed545c1-b851-4f86-bf5f-6cb7dadf37b3" />
 
-## User Profile, Mood History, Mood Following List, New Follow Request, Unfollow Confirmation Dialog
+## User Profile, Mood History, Mood Following List, Mood Followers List, User Mood History, New Follow Request Dialog, Unfollow Confirmation Dialog
 <img width="1478" alt="image" src="https://github.com/user-attachments/assets/bfdb4636-a6af-4dcc-a343-a8832567bf25" />
 
 ## Mood Feed Screen
