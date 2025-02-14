@@ -1,3 +1,39 @@
+# Requirement to Story Mapping
+
+[US 01.01.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#create-mood-event)
+[US 01.02.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#create-mood-event)
+[US 01.03.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#create-mood-event)
+[US 01.04.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#my-mood-history)
+[US 01.05.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#edit-mood-event)
+[US 01.06.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#delete-mood-event)
+
+[US 02.01.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#create-mood-event)
+[US 02.02.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#create-mood-event)
+[US 02.03.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#create-mood-event)
+[US 02.04.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#create-mood-event)
+
+[US 03.01.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#authentication-accounts-and-profile)
+
+[US 04.01.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#my-mood-history)
+[US 04.02.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#my-mood-history)
+[US 04.03.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#my-mood-history)
+[US 04.04.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#my-mood-history)
+
+[US 05.01.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#mood-map-view)
+[US 05.02.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#profile-followers-and-mood-history)
+[US 05.03.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#mood-event-feed)
+[US 05.04.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#mood-event-feed)
+[US 05.05.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#mood-event-feed)
+[US 05.06.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#mood-event-feed)
+
+[US 06.01.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#create-mood-event)
+[US 06.02.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#mood-map-view)
+[US 06.03.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#mood-map-view)
+[US 06.04.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#mood-map-view)
+
+[US 07.01.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#changes-in-connectivity)
+(US 07.01.01 is also shown in [Edit Mood Event](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#edit-mood-event))
+
 # Project Part 2 - Figma UI
 
 <img width="1388" alt="image" src="https://github.com/user-attachments/assets/18f3dc3d-760e-4f19-8675-3d11ab66b584" />
@@ -62,13 +98,17 @@ Users can view their own mood history in reverse chronological order on the my m
 
 In the my mood history page, users can filter the mood events by date, emotional state and reason (US 04.02.01, US 04.03.01, US 04.04.01).
 
+Clicking on a mood event, users can view all the details for that event (US 01.04.01).
+
 # Mood Event Feed
 
 <mood event feed story>
 
 Users can view the mood events of all the users they follow as a feed sorted in reverse chronological order (US 05.03.01).
 
-This feed can be filtered by date and emotional state (US 05.04.01, US 05.05.01).
+This feed can be filtered by date, emotional state and reason (US 05.04.01, US 05.05.01, US 05.06.01).
+
+Clicking on a mood event, users can view all the details for that event (US 01.04.01).
 
 # Mood Map View
 
@@ -79,3 +119,5 @@ Users can view a map of their own mood events using the "my moods" option (US 06
 Users can view a map of their following's mood events using the "my following list" option (US 06.03.01).
 
 Users can view a map of all nearby mood events (within 5km) using the "most recent participants' moods" option (US 06.04.01).
+
+Clicking on a mood event, users can view all the details for that event (US 01.04.01). I can then view the profile page of the creator of that mood event and request to follow that user (US 05.01.01).
