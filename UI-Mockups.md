@@ -29,7 +29,17 @@ Similar to the Mood Event Page, however fields will be pre-filled.
 
 This is the dialog to show when trying to delete a mood event.
 
+## Cancel Mood Event Adding or Editing Confirmation Dialog
+
+<img width="660" alt="image" src="https://github.com/user-attachments/assets/7288cb40-905d-49fb-a7ce-8f48fdedfec5" />
+
 ![Image](https://github.com/user-attachments/assets/e1ba6a84-381c-4d6b-be4e-4c618eb3566e)
+
+## Offline Edits Confirmation
+![image](https://github.com/user-attachments/assets/bbacc0d1-64a8-422e-9338-04f160c9a27c)
+
+## General Offline Dialogs
+<img width="875" alt="image" src="https://github.com/user-attachments/assets/42039fba-fc37-4c05-b7a4-d2921f5f35e1" />
 
 ## Mood Maps
 <img width="1466" alt="image" src="https://github.com/user-attachments/assets/2fe8588f-97f7-4c39-917b-325910f97843" />
@@ -43,7 +53,4 @@ This is the dialog to show when trying to delete a mood event.
 ## Filters
 
 <img width="593" alt="image" src="https://github.com/user-attachments/assets/6fccafa6-42d2-4649-996b-a4b3cba815b3" />
-
-## General Offline Dialogs
-<img width="875" alt="image" src="https://github.com/user-attachments/assets/42039fba-fc37-4c05-b7a4-d2921f5f35e1" />
 
