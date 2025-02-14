@@ -1,4 +1,4 @@
-# Login UI (created by Anton)
+# Login UI
 
 <img width="1219" alt="image" src="https://github.com/user-attachments/assets/246ddb47-b76f-4a61-8374-2ef09f2991c9" />
 
