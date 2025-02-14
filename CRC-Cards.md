@@ -15,7 +15,7 @@ All for classes which may end up being stored in the DB.
 **Collaborators**: Mood
 
 **Class**: Photo  
-**Responsibility**: Hold the image data of a photo. Implement size checking for form validation. Can be displayed by a UI class (TODO: which?)  
+**Responsibility**: Hold the image data of a photo. Implement size checking for form validation. Can be displayed by a UI class  
 **Collaborators**: Mood
 
 **Class**: Location  
