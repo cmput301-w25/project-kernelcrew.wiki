@@ -177,7 +177,7 @@ emotional states) from the participant’s filtered mood history list (that have
 
 **Class**: EventsMapCollection \
 **Responsibility**: Manages the events currently stored on the map in the database. \
-**Collaborators**: EventsMap \
+**Collaborators**: EventsMap 
 
 # Fragments:
 
