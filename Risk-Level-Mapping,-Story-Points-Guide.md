@@ -2,7 +2,7 @@
 # Risk Level Mapping
  - It helps categorize project requirements based on their estimated complexity and associated risk.
 
-| Story Point | Risk Level/Priority |
+| Priority    | Risk Level   |
 |-------------|--------------|
 | p0          | High Risk    |
 | p1          | Medium Risk  |
