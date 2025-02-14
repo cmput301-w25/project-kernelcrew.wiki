@@ -40,7 +40,7 @@ When launching the app, a user may create a new account or sign in with an exist
 
 The user can access their profile page to review their unique username from the home page.
 
-#Profile, Followers and Mood History
+# Profile, Followers and Mood History
 
 <img width="520" alt="image" src="https://github.com/user-attachments/assets/0218e55a-f7f1-4912-b105-669cd8dc6ca6" />
 
