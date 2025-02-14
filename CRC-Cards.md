@@ -55,11 +55,6 @@ All for classes which may end up being stored in the DB.
 **Responsibility**: Manages the events currently stored on the map in the database.  
 **Collaborators**: EventsMap 
 
-
-**Class**: EventsMapCollection  
-**Responsibility**: Manages the events currently stored on the map in the database.  
-**Collaborators**: EventsMap 
-
 **Class**: MapSelection  
 **Responsibility**: Stores the participant’s specified map type, either a map of the mood events (showing their
 emotional states) from the participant’s filtered mood history list (that have locations), or a map of the mood events (showing their emotional states and the username) from the participant’s filtered mood following list (that have locations), or a map of the most recent mood event of every participant (showing their emotional states) if the event has a location and is within 5 km of the participant’s current location.  
@@ -96,12 +91,6 @@ Classes responsible for managing changes to db collections.
 **Class**: AuthManger  
 **Responsibility**: Handles authenticating the user, validating credentials, and manages salting new information. Also could handle sessions so that user is not required to login every time they open the application. Also populates/creates a user class possibly with required info?  
 **Collaborators**: User
-
-
-**Class**: EventsMapCollection  
-**Responsibility**: Manages the events currently stored on the map in the database.  
-**Collaborators**: EventsMap 
-
 
 # UI Classes
 
