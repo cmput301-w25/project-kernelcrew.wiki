@@ -9,7 +9,7 @@
      - [CRC Cards](https://github.com/cmput301-w25/project-kernelcrew/wiki/CRC-Cards)
      - [UI Mockups](https://github.com/cmput301-w25/project-kernelcrew/wiki/UI-Mockups)
      - [Storyboard Sequences](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences)
-     - [Risk level mapping, Story Point Matrix](https://github.com/cmput301-w25/project-kernelcrew/wiki/Story-Points-Guide)
+     - [Risk Level Mapping, Story Points Guide](https://github.com/cmput301-w25/project-kernelcrew/wiki/Story-Points-Guide)
 
 
  - Project Part Three
