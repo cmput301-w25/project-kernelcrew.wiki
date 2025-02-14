@@ -89,7 +89,7 @@ Classes responsible for managing changes to db collections.
 **Collaborators**: ConnectionStatus
 
 **Class**: AuthManger  
-**Responsibility**: Handles authenticating the user, validating credentials, and manages salting new information. Also could handle sessions so that user is not required to login every time they open the application. Also populates/creates a user class possibly with required info?  
+**Responsibility**: Handles authenticating the user, validating credentials, and manages salting new information. Also could handle sessions so that user is not required to login every time they open the application. Also populates/creates a user class possibly with required info  
 **Collaborators**: User
 
 # UI Classes
@@ -173,7 +173,7 @@ Classes responsible for driving the UI. (Activities, Fragments, Adapters, etc.)
 **Collaborators**: ConnectionStatus and OfflineManager
 
 **Class**: ParticipantsMapActivity  
-**Responsibility**:  Displays other users mood events on a map. Toggle between “My Moods,” “Most recent participants’ moods,” “My following list.” (?)  
+**Responsibility**:  Displays other users mood events on a map. Toggle between “My Moods,” “Most recent participants’ moods,” “My following list.”
 **Collaborators**: MoodCollection, FilterFragment, Followers/Following Manager 
 
 
