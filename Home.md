@@ -12,7 +12,7 @@
      - [Risk Level Mapping, Story Points Guide](https://github.com/cmput301-w25/project-kernelcrew/wiki/Risk-Level-Mapping,-Story-Points-Guide)
 
 
- - Project Part Three
+ - [Project Part Three](https://github.com/cmput301-w25/project-kernelcrew/milestone/2)
 
 
- - Project Part Four
+ - [Project Part Four](https://github.com/cmput301-w25/project-kernelcrew/milestone/3)
