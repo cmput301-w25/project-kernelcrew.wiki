@@ -2,7 +2,7 @@
 # Legend to map story points to corresponding risk levels.
  - It helps categorize project requirements based on their estimated complexity and associated risk.
 
-| Story Point | Risk Level   |
+| Story Point | Risk Level/Priority |
 |-------------|--------------|
 | p0          | High Risk    |
 | p1          | Medium Risk  |
