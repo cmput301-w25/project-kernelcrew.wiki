@@ -197,8 +197,6 @@ emotional states) from the participant’s filtered mood history list (that have
 **Responsibility**: Store current filters of mood following list. \
 **Collaborators**: EventsMap
 
-# Offline Behaviour: 
-
 # Data Classes:
 
 **Class**: ConnectionStatus \
