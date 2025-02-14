@@ -1,5 +1,5 @@
 # Welcome to the project-kernelcrew wiki!
-# Meeting Notes:
+# Meeting Notes([Template](https://github.com/cmput301-w25/project-kernelcrew/wiki/Meeting-Notes-Minutes-Template)):
 
 
 ## Meeting with the Project Manager(Krish):
