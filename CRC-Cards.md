@@ -31,7 +31,7 @@ All for classes which may end up being stored in the DB.
 **Collaborators**: User, Mood
 
 **Class**: Mood History \
-**Responsibility**: Allows user to view previous mood events. Search and filter mood events. \
+**Responsibility**: Retrieves previous mood events of the user. Search and filter mood events. \
 **Collaborators**: Mood, User, User Profile
 
 # DB Model Classes
@@ -46,7 +46,7 @@ Classes responsible for managing changes to db collections.
 **Responsibility**: Manages the number of users in firebase \
 **Collaborators**: User
 
-**Class**: Followers/Following \
+**Class**: Followers/Following Manager \
 **Responsibility**: Manages the list of number of followers/following of user in firebase \
 **Collaborators**: User
 
@@ -63,7 +63,6 @@ Classes responsible for driving the UI. (Activities, Fragments, Adapters, etc.)
 **Responsibility**: Manages the page which is used to edit an existing mood event \
 **Collaborators**: Mood, MoodCollection, MoodEventFormFragment
 
-
 **Class**: MoodEventFormFragment \
 **Responsibility**: Fragment which manages the mood event form field for the CreateMoodEventActivity and EditMoodEventActivity pages \
 **Collaborators**: Mood, MoodCollection
@@ -71,3 +70,24 @@ Classes responsible for driving the UI. (Activities, Fragments, Adapters, etc.)
 **Class**: DeleteMoodEventDialogFragment \
 **Responsibility**: Dialog which asks for confirmation before deleting the user \
 **Collaborators**: MoodCollection
+
+**Class**: UserProfileActivity \
+**Responsibility**: Manages the user profile page \
+**Collaborators**: User, User Collection, MoodHistoryFragment, MoodCollection, Followers/FollowingFragment
+
+**Class**: MoodHistoryFragment \
+**Responsibility**: Dialog which displays list of previous mood events \
+**Collaborators**: Mood History, MoodCollection
+
+**Class**: Followers/FollowingFragment \
+**Responsibility**: Dialog which displays list of previous mood events, allows navigation to other users \
+**Collaborators**: User, UserCollection, Followers/Following Manager
+
+**Class**: MoodHistoryFragment \
+**Responsibility**: Dialog which displays list of previous mood events \
+**Collaborators**: Mood History, MoodCollection
+
+**Class**: SearchFragment \
+**Responsibility**: Dialog which displays a search bar for filtering mood history, passes results back to it \
+**Collaborators**: Mood, MoodHistoryFragment, EmotionalState
+
