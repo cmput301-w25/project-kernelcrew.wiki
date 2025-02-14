@@ -1,6 +1,6 @@
 # Create Mood Event
 
-<img width="619" alt="image" src="https://github.com/user-attachments/assets/a0679240-b5fb-42a9-a2de-2c790ee2b6d7" />
+<img width="515" alt="image" src="https://github.com/user-attachments/assets/6facd2b0-21a1-4f74-8696-89e2afb5535c" />
 
 Mood events can be created using the "+" floating action button on the home page. Upon completing the form, the new mood event is added to the mood event list (US 01.01.01).
 
@@ -10,5 +10,18 @@ Optionally, the user may express the reason for a mood event using a textual des
 
 Optionally, the user may set the social situation of the mood event using the dropdown (US 02.04.01).
 
+Optionally, the user may attach their location to the mood event using the location selector (US 06.01.01).
+
 # Edit Mood Event
 
+<img width="941" alt="image" src="https://github.com/user-attachments/assets/c50a6426-1e25-4c89-be73-d511828a93e2" />
+
+A mood event can be edited by viewing the event and then pressing "edit mood". This will open the edit mood event form. When changes are made and "submit" is pressed (US 01.05.01).
+
+If the user is offline, they will be shown a dialog warning them of that but will still let the user make the change to sync later (US 07.01.01).
+
+# Delete Mood Event
+
+<img width="795" alt="image" src="https://github.com/user-attachments/assets/17a5b4b2-a999-4bdd-a049-3258e96df1ce" />
+
+A mood event can be deleted by viewing the event and then pressing "delete". This will open the delete mood confirmation dialog. If the deletion is confirmed, the mood event will be deleted from the system (US 01.06.01).
