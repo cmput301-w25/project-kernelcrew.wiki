@@ -80,7 +80,7 @@ Classes responsible for driving the UI. (Activities, Fragments, Adapters, etc.)
 **Collaborators**: Mood History, MoodCollection
 
 **Class**: Followers/FollowingFragment \
-**Responsibility**: Dialog which displays list of previous mood events, allows navigation to other users \
+**Responsibility**: Dialog which displays list of followers/following of a user, allows navigation to other user's profiles\
 **Collaborators**: User, UserCollection, Followers/Following Manager
 
 **Class**: MoodHistoryFragment \
