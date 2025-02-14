@@ -1,6 +1,6 @@
 # Login Authentication
 
-<img width="1219" alt="image" src="https://github.com/user-attachments/assets/246ddb47-b76f-4a61-8374-2ef09f2991c9" />
+<img width="1036" alt="image" src="https://github.com/user-attachments/assets/2fc64258-9be0-470b-9d7c-2cef90f5ed75" />
 
 # Mood Event Form
 
