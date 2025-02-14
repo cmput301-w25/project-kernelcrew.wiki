@@ -80,7 +80,7 @@ Classes responsible for driving the UI. (Activities, Fragments, Adapters, etc.)
 **Collaborators**: Mood History, MoodCollection
 
 **Class**: Followers/FollowingFragment \
-**Responsibility**: Dialog which displays list of previous mood events, allows navigation to other users \
+**Responsibility**: Dialog which displays list of previous mood events, allows navigation to other users
 **Collaborators**: User, UserCollection, Followers/Following Manager
 
 **Class**: MoodHistoryFragment \
@@ -93,16 +93,17 @@ Classes responsible for driving the UI. (Activities, Fragments, Adapters, etc.)
 
 **Class**: MoodFeedFragment \
 **Responsibility**: Dialog which displays a list of moods on the home page \
-**Collaborators**: Mood, SearchFragment, CreateMoodEventActivity, MoodHistoryFragment, UserProfileActivity, MoodDetailsFragment \
+**Collaborators**: Mood, SearchFragment, CreateMoodEventActivity, MoodHistoryFragment, UserProfileActivity, MoodDetailsFragment
 
 **Class**: MoodDetailsFragment \
 **Responsibility**: Dialog which displays details of the selected mood \
-**Collaborators**: Mood, MoodFeedFragment, EditMoodEventActivity \
+**Collaborators**: Mood, MoodFeedFragment, EditMoodEventActivity
 
 **Class**: FilterFragment \
 **Responsibility**: Dialog in which user can filter moods using various filters \
-**Collaborators**: Filter, Mood, DateTime \
+**Collaborators**: Filter, Mood, DateTime
 
 **Class**: DisplayFilteredMoodFragment \
 **Responsibility**: Dialog in which user can view the filtered moods as a list \
-**Collaborators**: Mood, SearchFragment, CreateMoodEventActivity, MoodHistoryFragment, UserProfileActivity, MoodDetailsFragment, Filter, MoodDetailsFragment \
+**Collaborators**: Mood, SearchFragment, CreateMoodEventActivity, MoodHistoryFragment, UserProfileActivity, MoodDetailsFragment, Filter, MoodDetailsFragment
+
