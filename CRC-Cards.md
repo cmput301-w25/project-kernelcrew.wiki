@@ -20,7 +20,7 @@ All for classes which may end up being stored in the DB.
 
 **Class**: Location \
 **Responsibility**: Geo-coordinates of a mood event which can be displayed on a map \
-**Collaborators**: Map
+**Collaborators**: EventsMapCollection
 
 **Class**: User \
 **Responsibility**: Attributes of the user like username, list of followers/following and Mood History \
