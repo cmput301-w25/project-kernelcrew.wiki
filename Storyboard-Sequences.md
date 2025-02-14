@@ -112,7 +112,7 @@ Clicking on a mood event, users can view all the details for that event (US 01.0
 
 # Mood Map View
 
-<mood map view story>
+<img width="862" alt="image" src="https://github.com/user-attachments/assets/48fc2d87-3730-4642-80a5-ab49f6712973" />
 
 Users can view a map of their own mood events using the "my moods" option (US 06.02.01).
 
