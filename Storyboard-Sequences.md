@@ -38,7 +38,7 @@
 
 <img width="1388" alt="image" src="https://github.com/user-attachments/assets/18f3dc3d-760e-4f19-8675-3d11ab66b584" />
 
-update this
+
 
 # Create Mood Event
 
