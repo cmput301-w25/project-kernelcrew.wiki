@@ -1,7 +1,26 @@
 Add cards here
 
 
-**Class**: ClassNameHere \
-**Responsibility**: Does class things \
-**Collaborator**: Class2, Class3 \
+**Class**: Mood \
+**Responsibility**: Store creation time, creator, emotional state, trigger, social situation, reason text, reason photo and location of a mood event \
+**Collaborators**: DateTime, User (creator), EmotionalState, SocialSituation, Photo (reason photo), Location \
 
+**Class**: EmotionalState \
+**Responsibility**: Enum of all possible emotional states \
+**Collaborators**: Mood \
+
+**Class**: SocialSituation \
+**Responsibility**: Enum of all possible social situations \
+**Collaborators**: Mood \
+
+**Class**: Photo \
+**Responsibility**: Hold the image data of a photo. Implement size checking for form validation. Can be displayed by a UI class (TODO: which?) \
+**Collaborators**: Mood \
+
+**Class**: Location \
+**Responsibility**: Geo-coordinates of a mood event which can be displayed on a map \
+**Collaborators**: Map \
+
+**Class**: User \
+**Responsibility**: TODO \
+**Collaborators**: TODO \
