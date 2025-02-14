@@ -17,7 +17,7 @@ Similar to the Mood Event Page, however fields will be pre-filled.
 
 ![Image](https://github.com/user-attachments/assets/388b2abe-b704-4fbe-891f-8e6060195d02)
 ![Image](https://github.com/user-attachments/assets/05908e1e-b97a-45f5-bb4d-0afe3bcdd8bd)
-![Image](https://github.com/user-attachments/assets/86a9dadc-957d-437c-a3bf-46ea312de49b
+![Image](https://github.com/user-attachments/assets/86a9dadc-957d-437c-a3bf-46ea312de49b)
 
 # Dialogs
 
