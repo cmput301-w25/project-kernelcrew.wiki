@@ -42,6 +42,15 @@ Classes responsible for managing changes to db collections.
 **Responsibility**: Manages the mood collection in firebase \
 **Collaborators**: Mood
 
+**Class**: UserCollection \
+**Responsibility**: Manages the number of users in firebase \
+**Collaborators**: User
+
+**Class**: Followers/Following \
+**Responsibility**: Manages the list of number of followers/following of user in firebase \
+**Collaborators**: User
+
+
 # UI Classes
 
 Classes responsible for driving the UI. (Activities, Fragments, Adapters, etc.)
