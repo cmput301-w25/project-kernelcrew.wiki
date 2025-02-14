@@ -42,7 +42,7 @@
 
 # Create Mood Event
 
-<img width="515" alt="image" src="https://github.com/user-attachments/assets/6facd2b0-21a1-4f74-8696-89e2afb5535c" />
+<img width="493" alt="image" src="https://github.com/user-attachments/assets/84b18ca1-b249-486f-91ad-314bb0191456" />
 
 Mood events can be created using the "+" floating action button on the home page. Upon completing the form, the new mood event is added to the mood event list (US 01.01.01).
 
@@ -56,7 +56,7 @@ Optionally, the user may attach their location to the mood event using the locat
 
 # Edit Mood Event
 
-<img width="941" alt="image" src="https://github.com/user-attachments/assets/c50a6426-1e25-4c89-be73-d511828a93e2" />
+<img width="770" alt="image" src="https://github.com/user-attachments/assets/a76fb638-bc6e-4280-838f-738867310782" />
 
 A mood event can be edited by viewing the event and then pressing "edit mood". This will open the edit mood event form. When changes are made and "submit" is pressed (US 01.05.01).
 
@@ -64,13 +64,13 @@ If the user is offline, they will be shown a dialog warning them of that but wil
 
 # Delete Mood Event
 
-<img width="795" alt="image" src="https://github.com/user-attachments/assets/17a5b4b2-a999-4bdd-a049-3258e96df1ce" />
+<img width="525" alt="image" src="https://github.com/user-attachments/assets/63523c3d-ff0c-48fc-97ac-42232c3e82ba" />
 
 A mood event can be deleted by viewing the event and then pressing "delete". This will open the delete mood confirmation dialog. If the deletion is confirmed, the mood event will be deleted from the system (US 01.06.01).
 
 # Authentication, Accounts and Profile
 
-<img width="628" alt="image" src="https://github.com/user-attachments/assets/46ed16b5-9503-4dd6-a608-11a2f81d2a7f" />
+<img width="611" alt="image" src="https://github.com/user-attachments/assets/aa23201a-659a-4a05-ab15-253705e0db8d" />
 
 When launching the app, a user may create a new account or sign in with an existing account. Part of the account is the user's unique username selected when creating an account (US 03.01.01).
 
@@ -78,7 +78,7 @@ The user can access their profile page to review their unique username from the 
 
 # Profile, Followers and My Mood History
 
-<img width="767" alt="image" src="https://github.com/user-attachments/assets/d16ef90b-fc8e-46e8-90e6-2b6ca8f2ea9f" />
+<img width="531" alt="image" src="https://github.com/user-attachments/assets/0850548c-1309-45ea-9eea-4f0b555a0aa7" />
 
 Users can view their followers and all the other users they follow from their profile page. They can unfollow specific users. The user can also see the mood histories of other specific users.
 
@@ -98,7 +98,7 @@ If the user is offline, they will be shown a dialog warning them of that (US 07.
 
 # Mood Event Feed
 
-<mood event feed story>
+<img width="557" alt="image" src="https://github.com/user-attachments/assets/5520ff00-4a2c-4887-b34d-91c4ef807433" />
 
 Users can view the mood events of all the users they follow as a feed sorted in reverse chronological order (US 05.03.01).
 
@@ -108,7 +108,7 @@ Clicking on a mood event, users can view all the details for that event (US 01.0
 
 # Mood Map View
 
-<img width="862" alt="image" src="https://github.com/user-attachments/assets/48fc2d87-3730-4642-80a5-ab49f6712973" />
+<img width="839" alt="image" src="https://github.com/user-attachments/assets/4026d16e-1161-4859-bf78-93d7964fd00e" />
 
 Users can view a map of their own mood events using the "my moods" option (US 06.02.01).
 
