@@ -187,11 +187,13 @@
 # To do before Friday 5pm:
 
 * finish storypointing everything - everyone does their own sections
-* CRC cards - Taha
+* CRC cards - everyone does their own section then Taha makes sure it matches the submission
 * seperate out UI mockups on figma and take a screenshot of figma when done and upload to wiki- Anton and Jamie
 * seperate out storyboard sequences - Aidan
 * add a combined legend for wiki for story points, and risk: mapping p0 to high risk, p1 to medium risk, p2-low risk - Siddhant and Aditya
 * add 40% requirements for project part 3 to ToDo list- group call with everyone
+
+## Group call with everyone at 4pm to make sure we're good
 #
 
 
