@@ -25,3 +25,11 @@ If the user is offline, they will be shown a dialog warning them of that but wil
 <img width="795" alt="image" src="https://github.com/user-attachments/assets/17a5b4b2-a999-4bdd-a049-3258e96df1ce" />
 
 A mood event can be deleted by viewing the event and then pressing "delete". This will open the delete mood confirmation dialog. If the deletion is confirmed, the mood event will be deleted from the system (US 01.06.01).
+
+# Authentication, Accounts and Profile
+
+<img width="628" alt="image" src="https://github.com/user-attachments/assets/46ed16b5-9503-4dd6-a608-11a2f81d2a7f" />
+
+When launching the app, a user may create a new account or sign in with an existing account. Part of the account is the user's unique username selected when creating an account (US 03.01.01).
+
+The user can access their profile page to review their unique username from the home page.
