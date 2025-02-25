@@ -261,8 +261,8 @@
 # 📝 Meeting Notes/Minutes
 
 **📅 Date:** 2025-02-25 \
-**⏰ Time:** 13:00 - HH:MM \
-**📍 Location/Platform:** Online \
+**⏰ Time:** 13:00 - 13:45 \
+**📍 Location/Platform:** Online(Discord) \
 **👤 Facilitator:** Aditya
 
 ---
