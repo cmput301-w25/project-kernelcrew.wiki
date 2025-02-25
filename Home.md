@@ -13,6 +13,7 @@
 
 
  - [Project Part Three](https://github.com/cmput301-w25/project-kernelcrew/milestone/2)
+     - [(INTERNAL) Dev Guide](https://github.com/cmput301-w25/project-kernelcrew/wiki/Internal-Dev-Guide)
 
 
  - [Project Part Four](https://github.com/cmput301-w25/project-kernelcrew/milestone/3)
