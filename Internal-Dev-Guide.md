@@ -56,7 +56,20 @@ And then change the fragment name (following the `PascalCase` style) and then cl
 
 ---
 
+# Icons
 
+Icons are represented as "drawable" resources.
+
+Icons from the material icon must be manually added using the IDE. To do so, navigate to the resource manager panel
+
+![image](https://github.com/user-attachments/assets/71a89b09-5cd9-4c5a-9cfa-637425054cfd)
+
+Then click "+" > "SVG Drawable". In the wizard, the icon can be selected using the "clip art" selector.
+
+> Note: There is a bug in the IDE where sometimes icons won't load. To fix that, remove the `<sdk-path>/icons/material/icons_metadata.txt` file. On Linux/MacOS, `<sdk-path>` should default to `~/Android/sdk`.
+
+
+---
 
 
 # Material UI Elements
