@@ -309,14 +309,6 @@
     - tasks divided by features not frontend/backend
 - try to complete tasks by the weekend
 
-## 🎯 **Action Items**
-| Task          | Assigned To | Due Date    | Status (⏹️/⏳/✅)  |
-|---------------|-------------|-------------|-------------------|
-| Mood Details  | Aditya      | 2025-03-02  | ⏹️                |
-| Mood Feed     | Aditya      | 2025-03-02  | ⏹️                |
-
-
-
 ---
 
 ## 🚀 Next Steps  
@@ -326,4 +318,5 @@
 
 ## 📎 References  
 - [Materials UI](https://github.com/cmput301-w25/project-kernelcrew/wiki/Internal-Dev-Guide#material-ui-elements)  
+- [Closing pull requests automatically](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue)
 
