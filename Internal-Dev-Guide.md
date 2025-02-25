@@ -55,3 +55,12 @@ Select "Fragment (Blank)" and click "Next",
 And then change the fragment name (following the `PascalCase` style) and then click "Finish".
 
 ---
+
+
+
+
+# Material UI Elements
+
+[https://github.com/material-components/material-components-android/blob/master/docs/components/Card.md](https://github.com/material-components/material-components-android/blob/master/docs/components/Card.md)
+
+---
