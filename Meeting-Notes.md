@@ -308,6 +308,9 @@
 - Complete ~5 requirements per person
     - tasks divided by features not frontend/backend
 - try to complete tasks by the weekend
+- Document the PRs
+- Include information in PRs, branches, issues
+- Keep name of branches as feature name(or something related) not personal name
 
 ---
 
