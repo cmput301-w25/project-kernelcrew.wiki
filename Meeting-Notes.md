@@ -313,7 +313,7 @@
 | Task          | Assigned To | Due Date    | Status (⏹️/⏳/✅)  |
 |---------------|-------------|-------------|-------------------|
 | Mood Details  | Aditya      | 2025-03-02  | ⏹️                |
-| Mood Feed     | Aditya.     | 2025-03-02  | ⏹️                |
+| Mood Feed     | Aditya      | 2025-03-02  | ⏹️                |
 
 
 
