@@ -254,3 +254,76 @@
 
 
 
+
+
+
+
+# 📝 Meeting Notes/Minutes
+
+**📅 Date:** 2025-02-25 \
+**⏰ Time:** 13:00 - HH:MM \
+**📍 Location/Platform:** Online \
+**👤 Facilitator:** Aditya
+
+---
+
+## 👥 Attendance
+| Name      | Present (✅/❌) | Notes          |
+|-----------|----------------|----------------|
+| Aditya    | ✅              |                |
+| Taha      | ✅              |                |
+| Anton     | ✅              |                |
+| Aiden     | ✅              |                |
+| Siddhant  | ✅              |                |
+| James     | ✅              |                |
+
+
+---
+
+## 📌 Agenda  
+- Project Part 3  
+
+---
+
+## 🗣 Key Discussions  
+### 🔹 **Work Division among team members**  
+- about 5 tasks per teammate
+- ask krish if we need to update figma as we progress or not  
+
+### 🔹 **Testing**  
+- atleast 1 test per function  
+- 60% tests, 40% code  
+
+### 🔹 **Folder Organization**  
+- create folders within res, java folders to keep files organized  
+
+### 🔹 **Style, UI**  
+- use Google Materials UI/buttons for keeping ui consistent  
+- https://github.com/cmput301-w25/project-kernelcrew/wiki/Internal-Dev-Guide#material-ui-elements    
+
+---
+
+## ✅ Decisions Made  
+- [Use materials UI](https://github.com/cmput301-w25/project-kernelcrew/wiki/Internal-Dev-Guide#material-ui-elements)  
+- Complete ~5 requirements per person
+    - tasks divided by features not frontend/backend
+- try to complete tasks by the weekend
+
+## 🎯 **Action Items**
+| Task          | Assigned To | Due Date    | Status (⏹️/⏳/✅)  |
+|---------------|-------------|-------------|-------------------|
+| Mood Details  | Aditya      | 2025-03-02  | ⏹️                |
+| Mood Feed     | Aditya.     | 2025-03-02  | ⏹️                |
+
+
+
+---
+
+## 🚀 Next Steps  
+- Next Meeting probably on Monday  
+
+---
+
+## 📎 References  
+- [Materials UI](https://github.com/cmput301-w25/project-kernelcrew/wiki/Internal-Dev-Guide#material-ui-elements)  
+
