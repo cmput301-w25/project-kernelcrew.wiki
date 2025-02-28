@@ -258,7 +258,7 @@
 
 
 
-# 📝 Meeting Notes/Minutes
+# 📝 Meeting Notes/Minutes (Team Meeting)
 
 **📅 Date:** 2025-02-25 \
 **⏰ Time:** 13:00 - 13:50 \
@@ -322,4 +322,71 @@
 ## 📎 References  
 - [Materials UI](https://github.com/cmput301-w25/project-kernelcrew/wiki/Internal-Dev-Guide#material-ui-elements)  
 - [Closing pull requests automatically](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue)
+
+
+
+
+
+
+
+# 📝 Meeting Notes/Minutes (Meeting with the project manager)
+
+**📅 Date:** 2025-02-27 \
+**⏰ Time:** 19:35 - HH:MM \
+**📍 Location/Platform:** In-person \
+**👤 Facilitator:** Aditya
+
+---
+
+## 👥 Attendance
+| Name      | Present (✅/❌) | Notes         |
+|-----------|----------------|----------------|
+| Aditya    | ✅             |                |
+| Taha      | ✅             |                |
+| Anton     | ✅             |                |
+| Aiden     | ✅             |                |
+| Siddhant  | ✅             |                |
+| James     | ✅             |                |
+
+
+---
+
+## 📌 Agenda  
+- Project Part 3 eClass page/requirements/expectations released  
+
+---
+
+## 🗣 Key Discussions  
+### 🔹 **App screen**  
+- Take screenshots of app instead of editing one to one in figma everytime for every screen   
+
+### 🔹 **UI Mockups, UML**  
+- Need to write UI Mockups for PP3, new UML for PP4  
+
+### 🔹 **Testing**  
+- Complete tests by PP3  
+- Pre-populate data using @Before, write multiple tests using @Test, cleanup using @After  
+
+### 🔹 **Discussion for group participation**  
+- Discussion with Krish regarding teammates' work, work distribution, planned future work todo from today till deadline  
+
+### 🔹 **Feedback for PP3 to improve/implement in PP4**  
+- Includes: Wiki, Product Backlog, Kanban Board  
+- Does not Include: UI, color palette  
+
+---
+
+## ✅ Decisions Made  
+- Next Meeting on Monday  
+- Make sure to Generate JavaDocs for the app  
+
+---
+
+## 🚀 Next Steps  
+- Complete requirements by Sunday, meeting on Monday to review progress  
+
+---
+
+## 📎 References  
+- N/A  
 
