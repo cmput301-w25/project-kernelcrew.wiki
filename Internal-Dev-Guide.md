@@ -67,7 +67,7 @@ Icons from the material icon must be manually added using the IDE. To do so, nav
 Then click "+" > "SVG Drawable". In the wizard, the icon can be selected using the "clip art" selector.
 
 > Note: There is a bug in the IDE where sometimes icons won't load. To fix that, remove the `<sdk-path>/icons/material/icons_metadata.txt` file. On Linux/MacOS, `<sdk-path>` should default to `~/Android/sdk`.
-
+See: https://stackoverflow.com/questions/64382564/how-i-fix-nothing-to-show-in-my-vector-asset-in-android-studio
 
 ---
 
