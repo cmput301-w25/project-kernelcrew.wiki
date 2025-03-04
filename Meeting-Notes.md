@@ -390,3 +390,57 @@
 ## 📎 References  
 - N/A  
 
+/////
+
+
+# 📝 Meeting Notes/Minutes (Meeting with the group)
+
+**📅 Date:** 2025-03-04 \
+**⏰ Time:** 3:30 - HH:MM \
+**📍 Location/Platform:** Discord \
+**👤 Facilitator:** Anton
+
+---
+
+## 👥 Attendance
+| Name      | Present (✅/❌) | Notes         |
+|-----------|----------------|----------------|
+| Aditya    | ✅             |                |
+| Taha      | ✅             |                |
+| Anton     | ✅             |                |
+| Aiden     | ✅             |                |
+| Siddhant  | ✅             |                |
+| James     | ✅             |                |
+
+
+---
+
+## 📌 Agenda  
+- Discuss progress updates
+---
+
+## 🗣 Key Discussions  
+### 🔹 **Updates**  
+- We will need a few more days for everyone to be done their code
+- everyone need to update their Firebase rules to be able to save usernames
+
+### 🔹 **To ask Krish**  
+- Ask Krish about Project part 2 feedback - like the numbering of the requirements we lost marks for
+
+---
+
+## ✅ Decisions Made  
+- Next Meeting on Thursday in lab
+
+---
+
+## 🚀 Next Steps  
+- Keep working through the project part 3 requirements
+
+---
+
+## 📎 References  
+- N/A  
+
+
+
