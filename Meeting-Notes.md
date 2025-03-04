@@ -396,7 +396,7 @@
 # 📝 Meeting Notes/Minutes (Meeting with the group)
 
 **📅 Date:** 2025-03-04 \
-**⏰ Time:** 3:30 - HH:MM \
+**⏰ Time:** 3:30 - 4:23 \
 **📍 Location/Platform:** Discord \
 **👤 Facilitator:** Anton
 
