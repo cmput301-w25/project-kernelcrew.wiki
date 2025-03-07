@@ -450,9 +450,9 @@
 # 📝 Meeting Notes/Minutes
 
 **📅 Date:** 2025-03-06 \
-**⏰ Time:** HH:MM - HH:MM \
+**⏰ Time:** 18:23 - 19:07 \
 **📍 Location/Platform:** In-person \
-**👤 Facilitator:** [Name]
+**👤 Facilitator:** Aditya
 
 ---
 
@@ -470,35 +470,29 @@
 ---
 
 ## 📌 Agenda  
-- [Topic 1]  
+- PP3  
 - [Topic 2]  
 - [Additional Topics]  
 
 ---
 
 ## 🗣 Key Discussions  
-### 🔹 **[Topic 1]**  
-- [Summary]  
-- [Key Takeaways]  
+### 🔹 **Feedback on PP3**  
+- Too many CRC Cards  
+- inaccuracies in the core CRC cards  
 
-### 🔹 **[Topic 2]**  
-- [Summary]  
-- [Key Takeaways]  
+### 🔹 **Discussion**  
+- Checking in on progress of team-members as said in previous meeting  
+- Logging in expected progress until PP3 deadline(Monday)  
 
 ---
 
 ## ✅ Decisions Made  
-- [Decision 1]  
-- [Decision 2]
+- Complete most stuff(UML, Remaining features, JavaDocs)  
 
 ---
 
 ## 🚀 Next Steps  
-- [Next Meeting Date/Time]  
-- [Follow-ups for next meeting]  
+- Complete most stuff by Sunday  
 
 ---
-
-## 📎 References  
-- [Link to Documents]  
-
