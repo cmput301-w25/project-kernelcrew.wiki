@@ -447,7 +447,7 @@
 
 
 
-# 📝 Meeting Notes/Minutes
+# 📝 Meeting Notes/Minutes (Meeting with the project manager)
 
 **📅 Date:** 2025-03-06 \
 **⏰ Time:** 18:23 - 19:07 \
@@ -471,8 +471,6 @@
 
 ## 📌 Agenda  
 - PP3  
-- [Topic 2]  
-- [Additional Topics]  
 
 ---
 
