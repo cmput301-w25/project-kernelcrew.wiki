@@ -444,3 +444,61 @@
 
 
 
+
+
+
+# 📝 Meeting Notes/Minutes
+
+**📅 Date:** 2025-03-06 \
+**⏰ Time:** HH:MM - HH:MM \
+**📍 Location/Platform:** In-person \
+**👤 Facilitator:** [Name]
+
+---
+
+## 👥 Attendance
+| Name      | Present (✅/❌) | Notes          |
+|-----------|----------------|----------------|
+| Aditya    | ✅              |                |
+| Taha      | ✅              |                |
+| Anton     | ✅              |                |
+| Aiden     | ✅              |                |
+| Siddhant  | ✅              |                |
+| James     | ✅              |                |
+
+
+---
+
+## 📌 Agenda  
+- [Topic 1]  
+- [Topic 2]  
+- [Additional Topics]  
+
+---
+
+## 🗣 Key Discussions  
+### 🔹 **[Topic 1]**  
+- [Summary]  
+- [Key Takeaways]  
+
+### 🔹 **[Topic 2]**  
+- [Summary]  
+- [Key Takeaways]  
+
+---
+
+## ✅ Decisions Made  
+- [Decision 1]  
+- [Decision 2]
+
+---
+
+## 🚀 Next Steps  
+- [Next Meeting Date/Time]  
+- [Follow-ups for next meeting]  
+
+---
+
+## 📎 References  
+- [Link to Documents]  
+
