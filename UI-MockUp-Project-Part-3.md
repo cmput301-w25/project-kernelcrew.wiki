@@ -17,7 +17,7 @@ Update UI MockUp for Project Part3
 
 # Log Mood
 
-<img width="323" alt="image" src="https://github.com/user-attachments/assets/53fcab74-6161-4243-a5f3-c22a19f5153a" />
+<img width="309" alt="image" src="https://github.com/user-attachments/assets/1b391bfb-6b6c-41de-8bf3-8345e7bb672e" />
 <img width="326" alt="image" src="https://github.com/user-attachments/assets/4a6e96d5-7288-4a8a-9a17-e7910aea7347" />
 
 
