@@ -22,6 +22,8 @@ Update UI MockUp for Project Part3
 
 ## Edit Mood
 
+<img width="310" alt="image" src="https://github.com/user-attachments/assets/9db620ad-42aa-46d9-b45f-ef3189428c70" />
+
 
 # Profile Page
 
