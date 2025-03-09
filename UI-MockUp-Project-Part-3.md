@@ -21,6 +21,11 @@ Update UI MockUp for Project Part3
 <img width="326" alt="image" src="https://github.com/user-attachments/assets/4a6e96d5-7288-4a8a-9a17-e7910aea7347" />
 
 
+**Profile Page**
+
+<img width="315" alt="image" src="https://github.com/user-attachments/assets/cc0c081a-a251-4a24-a2c9-0478bdfb41a8" />
+
+
 
 
 
