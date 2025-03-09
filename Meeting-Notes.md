@@ -273,7 +273,7 @@
 | Aditya    | ✅              |                |
 | Taha      | ✅              |                |
 | Anton     | ✅              |                |
-| Aiden     | ✅              |                |
+| Aidan     | ✅              |                |
 | Siddhant  | ✅              |                |
 | James     | ✅              |                |
 
@@ -344,7 +344,7 @@
 | Aditya    | ✅             |                |
 | Taha      | ✅             |                |
 | Anton     | ✅             |                |
-| Aiden     | ✅             |                |
+| Aidan     | ✅             |                |
 | Siddhant  | ✅             |                |
 | James     | ✅             |                |
 
@@ -408,7 +408,7 @@
 | Aditya    | ✅             |                |
 | Taha      | ✅             |                |
 | Anton     | ✅             |                |
-| Aiden     | ✅             |                |
+| Aidan     | ✅             |                |
 | Siddhant  | ✅             |                |
 | James     | ✅             |                |
 
@@ -462,7 +462,7 @@
 | Aditya    | ✅              |                |
 | Taha      | ✅              |                |
 | Anton     | ✅              |                |
-| Aiden     | ✅              |                |
+| Aidan     | ✅              |                |
 | Siddhant  | ✅              |                |
 | James     | ✅              |                |
 
@@ -492,5 +492,102 @@
 
 ## 🚀 Next Steps  
 - Complete most stuff by Sunday  
+
+---
+
+
+
+
+
+
+# 📝 Meeting Notes/Minutes (Team Meeting)
+
+**📅 Date:** 2025-03-09 \
+**⏰ Time:** 17:00 - 17:42 \
+**📍 Location/Platform:** Online(Discord) \
+**👤 Facilitator:** Aditya
+
+---
+
+## 👥 Attendance
+| Name      | Present (✅/❌) | Notes          |
+|-----------|----------------|----------------|
+| Aditya    | ✅             |                |
+| Taha      | ✅             |                |
+| Anton     | ✅             |                |
+| Aidan     | ✅             |                |
+| Siddhant  | ✅             |                |
+| James     | ✅             |                |
+
+
+---
+
+## 📌 Agenda  
+- Remaining features  
+- bugs, final testing  
+- uml, ui, mockup, storyboard sequences, etc  
+
+---
+
+## 🗣 Key Discussions  
+### 🔹 **Checking in on progress**  
+- small bugs in mood history  
+
+### 🔹 **TODO**  
+- UI mockups and/or Update Figma screens  
+- storyboard sequences  
+- UML  
+- Maybe more tests(60% tests)  
+     - but we did cover most of the functionality  
+- Code Documentation  
+
+---
+
+## ✅ Decisions Made  
+> 1-Feedback: Address any TA feedback on the previous project part. Feedback issues tracked in some way on the repository. TA approves of most of the changes made to address feedback.
+Nothing to address here.
+
+> 2-Code base/prototype: Tangible prototype with half-way checkpoint user stories fully implemented. The implemented user stories actually represent half of the project user stories. Code is well-organized, readable, and follows java naming conventions. All code for a user story can be easily identified. Code checks for errors. Comprehensive connectivity to server.
+Do it run good? LGTM but we can verify this.
+
+> 3-Documentation: All model classes & methods are correctly documented. Each source code file has an introductory comment describing its purpose or role within the application. Outstanding issues are documented for each class. Javadoc comments for model classes and their public methods (at least) are available in the repository as html files.
+@Aditya and @Siddhant will prep this. @everyone will update today and tomorrow.
+
+> 4-Test Cases: Comprehensive Unit tests are written for the model classes. Convincing and passing tests for completed implementation. Comprehensive intent tests are written for the implemented user stories. Tests are runnable. Test code is in the source repository. Test data is realistic.
+We need someone to write unit tests on all the controllers. UI tests are good.
+
+> 5-OO design: Layering in design, including entity, control, and boundary objects. Proper encapsulation. OO design is documented using a UML class diagram and the diagram represents the current state of code. Class diagram includes details on key attributes and
+> methods. Diagrams are neatly laid out and well labeled.
+Again, we use UML stuff from @Aditya and @Siddhant
+
+
+> 6-Backlog: The backlog is up-to-date and shows the user stories that are complete at this checkpoint.
+We are good here.
+
+> 7- User Interface Mockups and Storyboard Sequences: These are updated to represent any newly added requirements. Feedback from part 2 is incorporated.
+@Siddhant will verify this.
+
+> 8-Sprint Planning and Reviews: Comprehensive sprint plans are available in wiki. Sprint plans record what user stories are planned for each weekly sprint at its start, including which team member is to work on them. Riskier requirements are prioritized early. Team tried to stick to the plan or modify it based on feedback from TA during weekly meetings.
+We are good here.
+
+> 9-Demo: Team is able to give you a walk through of every user story. All the user stories are usable using the UI. No bugs, last second workarounds, or missing pieces. All team members are present during the demo.
+Will do a demo Thursday at the lab.
+
+> 10-Tool use: All team members use GitHub regularly and consistently. Use of Issues is obvious. Commits/merges/PRs are small and frequent. Commit messages are helpful information for teammates. Well organized repository and branches. Project does not have links to external content that might change.
+We are good here.
+
+> Relative Quality: Excellence in quality can be defined as significant innovation and creativity in the app's UI, workflow, and feature design. Ask yourself, how is this project better than a project that meets the minimum requirements
+We are good here too.
+
+
+For docs:
+- We can do a UML class diagram for all data classes
+- Each controller has one (or more) sequence diagrams
+- Make sure **everything** has JavaDoc comments.
+
+---
+
+## 🚀 Next Steps  
+- Next Meeting: [Maybe Monday/Tuesday, or directly Thursday lab](https://www.when2meet.com/?29465255-LGTQP)  
 
 ---
