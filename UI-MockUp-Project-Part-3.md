@@ -10,4 +10,10 @@ Update UI MockUp for Project Part3
 
 <img width="324" alt="image" src="https://github.com/user-attachments/assets/1f38d6db-f690-408f-b2c0-13b829c5cf29" />
 
+***Mood Details***
+
+<img width="318" alt="image" src="https://github.com/user-attachments/assets/f9fec52c-00a7-425d-bfb9-a62389161532" />
+<img width="320" alt="image" src="https://github.com/user-attachments/assets/b818e9a7-57f3-418d-8c52-8cdecf7bd5a8" />
+
+
 
