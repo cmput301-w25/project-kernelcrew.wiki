@@ -1,7 +1,5 @@
 # Welcome to the Kernel Crew's wiki!
 
----
-
 ## **Table of Contents**
 
  - [Meeting Notes](https://github.com/cmput301-w25/project-kernelcrew/wiki/Meeting-Notes)
