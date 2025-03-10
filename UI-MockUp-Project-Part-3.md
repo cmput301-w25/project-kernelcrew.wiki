@@ -16,12 +16,13 @@ Update UI MockUp for Project Part3
 
 # Mood Details
 
-![image](https://github.com/user-attachments/assets/050584b2-d222-4ae5-90cc-1a04e25a5daf)
+![image](https://github.com/user-attachments/assets/56a31f72-ee56-4df4-98db-30fd3b50ade7)
 
-![image](https://github.com/user-attachments/assets/57623e21-6ca7-45f3-bada-b2f585cb3619)
+![image](https://github.com/user-attachments/assets/90fb0be5-d806-4fd7-b82e-a0b3e093ea23)
 
 ## Edit Mood
-![image](https://github.com/user-attachments/assets/a8b06a48-9ba9-4c0e-b26d-9b5f3530aa58)
+![image](https://github.com/user-attachments/assets/f5d626ab-278f-4691-9ba8-cb293159c301)
+![image](https://github.com/user-attachments/assets/f6775329-04ac-45ce-900c-59a058f82790)
 
 ## Delete Mood
 ![image](https://github.com/user-attachments/assets/108e3a08-08d5-4dcf-b69e-dbe5f4d934ff)
@@ -29,12 +30,12 @@ Update UI MockUp for Project Part3
 
 # Log Mood
 
-### TO DO
+![image](https://github.com/user-attachments/assets/9ce6da12-3944-486c-b182-fb5592a3e69b)
+![image](https://github.com/user-attachments/assets/39a12d1f-0fdd-47a6-933b-3b60399e07a1)
+
 
 
 # Profile Page
-
-
 
 
 <img width="315" alt="image" src="https://github.com/user-attachments/assets/cc0c081a-a251-4a24-a2c9-0478bdfb41a8" />
@@ -43,6 +44,11 @@ Update UI MockUp for Project Part3
 ## Mood History
 
 ![image](https://github.com/user-attachments/assets/b2c50602-8601-4cc7-b2b1-ab004748452a)
+
+## Location Request
+
+![image](https://github.com/user-attachments/assets/ee71aa7f-70da-4762-b2ce-e1dd42dd3c71)
+
 
 
 
