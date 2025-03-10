@@ -51,6 +51,18 @@ Update UI MockUp for Project Part3
 
 ![image](https://github.com/user-attachments/assets/ee71aa7f-70da-4762-b2ce-e1dd42dd3c71)
 
+<img width="544" alt="Screenshot 2025-03-10 at 4 57 22 PM" src="https://github.com/user-attachments/assets/d86a2c3b-1197-4675-8469-9be835b43257" />
+<img width="718" alt="Screenshot 2025-03-10 at 4 57 01 PM" src="https://github.com/user-attachments/assets/80cb4394-6bfb-40d6-aba2-66d44a687053" />
+![Screenshot 2025-03-10 at 4 56 56 PM (2)](https://github.com/user-attachments/assets/4b0daf02-d12f-4c20-8d7f-b2d19efe3d25)
+<img width="1440" alt="Screenshot 2025-03-10 at 4 56 56 PM" src="https://github.com/user-attachments/assets/4ec6aba8-8d67-42b4-8d3f-a3e398fbd48a" />
+<img width="644" alt="Screenshot 2025-03-10 at 4 56 34 PM" src="https://github.com/user-attachments/assets/f5c65847-625a-46d8-adfd-41d782b323ce" />
+<img width="581" alt="Screenshot 2025-03-10 at 4 56 00 PM" src="https://github.com/user-attachments/assets/fdcb4a97-f564-4a20-ad1e-59e4c1d6807f" />
+![Screenshot 2025-03-10 at 4 55 55 PM (2)](https://github.com/user-attachments/assets/2e9cc306-1653-4602-b12a-8c8753b78be2)
+<img width="1440" alt="Screenshot 2025-03-10 at 4 55 55 PM" src="https://github.com/user-attachments/assets/0f356414-8c66-47dd-b771-26f4c62b8e66" />
+![Screenshot 2025-03-10 at 4 55 19 PM (2)](https://github.com/user-attachments/assets/a4b29910-0d76-4c30-b6cd-9e6a619185d3)
+<img width="1440" alt="Screenshot 2025-03-10 at 4 55 19 PM" src="https://github.com/user-attachments/assets/4cc0300b-8a82-4a85-b0d7-d3c4961164fd" />
+<img width="689" alt="Screenshot 2025-03-10 at 4 54 57 PM" src="https://github.com/user-attachments/assets/f1a4ce87-2dfb-4f3e-a8a9-8123c3d7ec00" />
+<img width="695" alt="Screenshot 2025-03-10 at 4 54 15 PM" src="https://github.com/user-attachments/assets/1103625e-169d-47c1-b911-3a478562faf8" />
 
 
 
