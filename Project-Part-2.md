@@ -1,4 +1,4 @@
-<h3>Deliverables</h3>
+### Deliverables
 <ol>
 <li>Product Backlog:<br>Form the
  initial partial user stories into a backlog of the product's 
