@@ -15,14 +15,15 @@ Update UI MockUp for Project Part3
 <img width="318" alt="image" src="https://github.com/user-attachments/assets/f9fec52c-00a7-425d-bfb9-a62389161532" />
 <img width="320" alt="image" src="https://github.com/user-attachments/assets/b818e9a7-57f3-418d-8c52-8cdecf7bd5a8" />
 
+## Edit Mood
+
+<img width="310" alt="image" src="https://github.com/user-attachments/assets/9db620ad-42aa-46d9-b45f-ef3189428c70" />
+
 # Log Mood
 
 <img width="309" alt="image" src="https://github.com/user-attachments/assets/1b391bfb-6b6c-41de-8bf3-8345e7bb672e" />
 <img width="326" alt="image" src="https://github.com/user-attachments/assets/4a6e96d5-7288-4a8a-9a17-e7910aea7347" />
 
-## Edit Mood
-
-<img width="310" alt="image" src="https://github.com/user-attachments/assets/9db620ad-42aa-46d9-b45f-ef3189428c70" />
 
 
 # Profile Page
