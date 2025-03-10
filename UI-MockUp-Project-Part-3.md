@@ -51,6 +51,8 @@ Update UI MockUp for Project Part3
 
 ![image](https://github.com/user-attachments/assets/ee71aa7f-70da-4762-b2ce-e1dd42dd3c71)
 
+## Storyboard Sequences
+
 <img width="544" alt="Screenshot 2025-03-10 at 4 57 22 PM" src="https://github.com/user-attachments/assets/d86a2c3b-1197-4675-8469-9be835b43257" />
 <img width="718" alt="Screenshot 2025-03-10 at 4 57 01 PM" src="https://github.com/user-attachments/assets/80cb4394-6bfb-40d6-aba2-66d44a687053" />
 ![Screenshot 2025-03-10 at 4 56 56 PM (2)](https://github.com/user-attachments/assets/4b0daf02-d12f-4c20-8d7f-b2d19efe3d25)
