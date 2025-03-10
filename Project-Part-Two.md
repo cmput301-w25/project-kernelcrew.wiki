@@ -1,4 +1,29 @@
-# **Table of Contents**
+<h3>Deliverables</h3>
+<ol>
+<li>Product Backlog:<br>Form the
+ initial partial user stories into a backlog of the product's 
+requirements. These requirements should be created as sub-issues of the User-story issues created and set up in the Issues tab for Part 1. For each user story and their requirements, estimate its size in story points, 
+and denote its risk level (i.e., low, medium, or high). These 
+requirements will likely evolve and should be maintained up-to-date 
+throughout the project. Make sure they are numbered for easy reference. 
+Note which stories will be released for the half-way checkpoint. Ensure that user stories don't map only to a single requirement, if it's a larger more ambiguous story, break it down into smaller components. Work with your assigned TA to figure out what that should look like. If all user stories are mapped to only a single requirement, there will be penalization.<br><br>You are also required to use GitHub's Project Milestone flag to indicate which issues will be completed by the Halfway Checkpoint which is our Project Part 3. Estimate at least 40% of the created issues to be completed by then, you <strong>will be marked</strong> on how well that plan was executed by Project Part 3.<br><br></li>
+<li>User Interface Mockups and Storyboard Sequences:<br>Diagram
+ the layout of your main user interface and major dialogs, with comments
+ describing the important elements. Also, diagram storyboard sequences 
+of using your application, with transitions between different states of 
+the user interface, caused by the user manipulating the controls or 
+providing input. Within the diagrams, reference the relevant 
+requirements. Convincingly show all the requirements are covered.<br><br>A great industry-standard tool that we recommend for this task is <a href="https://www.figma.com/" target="_blank">Figma</a>.<br><br></li>
+<li><strong>Object-Oriented Analysis</strong>:<br>Document
+ your initial object-oriented analysis using CRC cards, focusing on the most important anticipated 
+classes, their responsibilities, and collaborators. Easily accessible links to these should be present in the Wiki section of your project that was setup in Part 1.<br><br></li><li><strong>Tool use:</strong><br>Regular
+ and consistent use of GitHub by all team members to share files for the
+ project deliverables, to effectively track issues, and to manage tasks. You are also <strong>required </strong>to make meeting notes for meetings with all members involved (Meetings with your assigned TAs are also included in this task). The meeting notes have to be compiled and published on the Project's Wiki.&nbsp;&nbsp;</li></ol>
+<ol>
+</ol>
+
+---
+# Table of Contents
 - [Project Part Two Milestone](https://github.com/cmput301-w25/project-kernelcrew/milestone/1)
   - [CRC Cards](#crc-cards)
   - [UI Mockups](#ui-mockups)
@@ -254,42 +279,43 @@ This is the dialog to show when trying to delete a mood event.
 <img width="593" alt="image" src="https://github.com/user-attachments/assets/6fccafa6-42d2-4649-996b-a4b3cba815b3" />
 
 ---
+
 # Storyboard Sequences
 ## Requirement to Story Mapping
 
-[US 01.01.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#create-mood-event)
-[US 01.02.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#create-mood-event)
-[US 01.03.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#create-mood-event)
-[US 01.04.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#profile-followers-and-my-mood-history)
-[US 01.05.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#edit-mood-event)
-[US 01.06.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#delete-mood-event)
+[US 01.01.01](#create-mood-event)
+[US 01.02.01](#create-mood-event)
+[US 01.03.01](#create-mood-event)
+[US 01.04.01](#profile-followers-and-my-mood-history)
+[US 01.05.01](#edit-mood-event)
+[US 01.06.01](#delete-mood-event)
 
-[US 02.01.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#create-mood-event)
-[US 02.02.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#create-mood-event)
-[US 02.03.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#create-mood-event)
-[US 02.04.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#create-mood-event)
+[US 02.01.01](#create-mood-event)
+[US 02.02.01](#create-mood-event)
+[US 02.03.01](#create-mood-event)
+[US 02.04.01](#create-mood-event)
 
-[US 03.01.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#authentication-accounts-and-profile)
+[US 03.01.01](#authentication-accounts-and-profile)
 
-[US 04.01.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#profile-followers-and-my-mood-history)
-[US 04.02.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#profile-followers-and-my-mood-history)
-[US 04.03.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#profile-followers-and-my-mood-history)
-[US 04.04.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#profile-followers-and-my-mood-history)
+[US 04.01.01](#profile-followers-and-my-mood-history)
+[US 04.02.01](#profile-followers-and-my-mood-history)
+[US 04.03.01](#profile-followers-and-my-mood-history)
+[US 04.04.01](#profile-followers-and-my-mood-history)
 
-[US 05.01.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#mood-map-view)
-[US 05.02.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#profile-followers-and-my-mood-history)
-[US 05.03.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#mood-event-feed)
-[US 05.04.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#mood-event-feed)
-[US 05.05.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#mood-event-feed)
-[US 05.06.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#mood-event-feed)
+[US 05.01.01](#mood-map-view)
+[US 05.02.01](#profile-followers-and-my-mood-history)
+[US 05.03.01](#mood-event-feed)
+[US 05.04.01](#mood-event-feed)
+[US 05.05.01](#mood-event-feed)
+[US 05.06.01](#mood-event-feed)
 
-[US 06.01.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#create-mood-event)
-[US 06.02.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#mood-map-view)
-[US 06.03.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#mood-map-view)
-[US 06.04.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#mood-map-view)
+[US 06.01.01](#create-mood-event)
+[US 06.02.01](#mood-map-view)
+[US 06.03.01](#mood-map-view)
+[US 06.04.01](#mood-map-view)
 
-[US 07.01.01](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#changes-in-connectivity)
-(US 07.01.01 is also shown in [Edit Mood Event](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences#edit-mood-event))
+[US 07.01.01](#changes-in-connectivity)
+(US 07.01.01 is also shown in [Edit Mood Event](#edit-mood-event))
 
 ## Project Part 2 - Figma UI
 
@@ -373,5 +399,3 @@ Users can view a map of their following's mood events using the "my following li
 Users can view a map of all nearby mood events (within 5km) using the "most recent participants' moods" option (US 06.04.01).
 
 Clicking on a mood event, users can view all the details for that event (US 01.04.01). I can then view the profile page of the creator of that mood event and request to follow that user (US 05.01.01).
-
-

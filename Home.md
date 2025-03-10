@@ -1,19 +1,20 @@
 # Welcome to the Kernel Crew's wiki!
 
-## **Table of Contents**
+### Current Milestone
+- **Milestone:** Project Part Three
+- **Due Date:** Monday, March 10th 2025
+- **Status:** In Progress
+  
+---
 
- - [Meeting Notes](https://github.com/cmput301-w25/project-kernelcrew/wiki/Meeting-Notes)
- - [Project Part Two](https://github.com/cmput301-w25/project-kernelcrew/milestone/1)
-     - [CRC Cards](https://github.com/cmput301-w25/project-kernelcrew/wiki/CRC-Cards)
-     - [UI Mockups](https://github.com/cmput301-w25/project-kernelcrew/wiki/UI-Mockups)
-     - [Storyboard Sequences](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences)
-     - [Risk Level Mapping, Story Points Guide](https://github.com/cmput301-w25/project-kernelcrew/wiki/Risk-Level-Mapping,-Story-Points-Guide)
+This wiki is a work in progress so excuse the mess! Please look at the pages located on the left, each project part has its own separate and viewable page with internal table of contents to help your viewing experience.
 
+Available documentation:
+- [Getting Started Instructions](https://github.com/cmput301-w25/project-kernelcrew/blob/main/docs/getting-started.md)
+- [Internal Developer Guide](https://github.com/cmput301-w25/project-kernelcrew/wiki/Internal-Dev-Guide)
+- [Meeting Notes](https://github.com/cmput301-w25/project-kernelcrew/wiki/Meeting-Notes)
+- [JavaDocs](https://cmput301-w25.github.io/project-kernelcrew/)
 
- - [Project Part Three](https://github.com/cmput301-w25/project-kernelcrew/milestone/2)
-     - [(INTERNAL) Dev Guide](https://github.com/cmput301-w25/project-kernelcrew/wiki/Internal-Dev-Guide)
-     - [JavaDocs](https://cmput301-w25.github.io/project-kernelcrew/)
-     - [UML](https://github.com/cmput301-w25/project-kernelcrew/wiki/UML-for-Project-Part-3)
-
-
- - [Project Part Four](https://github.com/cmput301-w25/project-kernelcrew/milestone/3)
+Other documentation:
+- [CI Documentation](https://github.com/cmput301-w25/project-kernelcrew/blob/main/docs/ci.md)
+- [Scrum Board](https://github.com/orgs/cmput301-w25/projects/65/views/1)
