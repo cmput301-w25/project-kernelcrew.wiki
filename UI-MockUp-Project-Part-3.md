@@ -34,6 +34,7 @@ Update UI MockUp for Project Part3
 
 ## Mood History
 
+<img width="309" alt="image" src="https://github.com/user-attachments/assets/8aa6b9de-2c70-45da-bbc5-214461eae34b" />
 
 
 
