@@ -1,9 +1,9 @@
 # **Table of Contents**
 - [Project Part Two Milestone](https://github.com/cmput301-w25/project-kernelcrew/milestone/1)
-     - [CRC Cards]()
-     - [UI Mockups](https://github.com/cmput301-w25/project-kernelcrew/wiki/UI-Mockups)
-     - [Storyboard Sequences](https://github.com/cmput301-w25/project-kernelcrew/wiki/Storyboard-Sequences)
-     - [Risk Level Mapping, Story Points Guide](https://github.com/cmput301-w25/project-kernelcrew/wiki/Risk-Level-Mapping,-Story-Points-Guide)
+  - [CRC Cards](#crc-cards)
+  - [UI Mockups](#ui-mockups)
+  - [Storyboard Sequences](#storyboard-sequences)
+  - [Risk Level Mapping, Story Points Guide](https://github.com/cmput301-w25/project-kernelcrew/wiki/Risk-Level-Mapping,-Story-Points-Guide)
 
 ---
 
@@ -373,4 +373,5 @@ Users can view a map of their following's mood events using the "my following li
 Users can view a map of all nearby mood events (within 5km) using the "most recent participants' moods" option (US 06.04.01).
 
 Clicking on a mood event, users can view all the details for that event (US 01.04.01). I can then view the profile page of the creator of that mood event and request to follow that user (US 05.01.01).
+
 
