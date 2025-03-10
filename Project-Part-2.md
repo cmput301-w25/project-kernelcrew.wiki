@@ -1,26 +1,49 @@
-### Deliverables
-<ol>
-<li>Product Backlog:<br>Form the
- initial partial user stories into a backlog of the product's 
-requirements. These requirements should be created as sub-issues of the User-story issues created and set up in the Issues tab for Part 1. For each user story and their requirements, estimate its size in story points, 
-and denote its risk level (i.e., low, medium, or high). These 
-requirements will likely evolve and should be maintained up-to-date 
-throughout the project. Make sure they are numbered for easy reference. 
-Note which stories will be released for the half-way checkpoint. Ensure that user stories don't map only to a single requirement, if it's a larger more ambiguous story, break it down into smaller components. Work with your assigned TA to figure out what that should look like. If all user stories are mapped to only a single requirement, there will be penalization.<br><br>You are also required to use GitHub's Project Milestone flag to indicate which issues will be completed by the Halfway Checkpoint which is our Project Part 3. Estimate at least 40% of the created issues to be completed by then, you <strong>will be marked</strong> on how well that plan was executed by Project Part 3.<br><br></li>
-<li>User Interface Mockups and Storyboard Sequences:<br>Diagram
- the layout of your main user interface and major dialogs, with comments
- describing the important elements. Also, diagram storyboard sequences 
-of using your application, with transitions between different states of 
-the user interface, caused by the user manipulating the controls or 
-providing input. Within the diagrams, reference the relevant 
-requirements. Convincingly show all the requirements are covered.<br><br>A great industry-standard tool that we recommend for this task is <a href="https://www.figma.com/" target="_blank">Figma</a>.<br><br></li>
-<li><strong>Object-Oriented Analysis</strong>:<br>Document
- your initial object-oriented analysis using CRC cards, focusing on the most important anticipated 
-classes, their responsibilities, and collaborators. Easily accessible links to these should be present in the Wiki section of your project that was setup in Part 1.<br><br></li><li><strong>Tool use:</strong><br>Regular
- and consistent use of GitHub by all team members to share files for the
- project deliverables, to effectively track issues, and to manage tasks. You are also <strong>required </strong>to make meeting notes for meetings with all members involved (Meetings with your assigned TAs are also included in this task). The meeting notes have to be compiled and published on the Project's Wiki.&nbsp;&nbsp;</li></ol>
-<ol>
-</ol>
+# Project Deliverables
+
+## 1. Product Backlog
+Form the initial partial user stories into a backlog of the product's requirements. These requirements should be created as sub-issues of the User Story issues and set up in the Issues tab for Part 1. 
+
+For each user story and its requirements:
+- Estimate its size in **story points**.
+- Denote its **risk level** (**low, medium, or high**).
+- Number the requirements for easy reference.
+
+These requirements will likely evolve and should be maintained up-to-date throughout the project. Ensure that user stories do not map to only a single requirement—if a story is large or ambiguous, break it down into smaller components. Work with your assigned TA to refine the structure if needed. **Failure to break down large user stories will result in penalization.**
+
+Additionally:
+- Use GitHub’s **Project Milestone** flag to indicate which issues will be completed by the **Halfway Checkpoint (Project Part 3)**.
+- At least **40% of the created issues must be estimated for completion** by the Halfway Checkpoint.
+- You **will be graded** on how well this plan is executed by Project Part 3.
+
+---
+
+## 2. User Interface Mockups and Storyboard Sequences
+- Diagram the layout of the **main user interface** and **major dialogs**, with comments describing the important elements.
+- Diagram **storyboard sequences** that depict user interactions with the application.
+- Show transitions between different states of the UI, caused by user inputs.
+- Within the diagrams, reference the **relevant requirements**.
+- Ensure that **all requirements** are convincingly covered in the diagrams.
+
+### Recommended Tool:
+We strongly recommend using **[Figma](https://www.figma.com/)** for this task.
+
+---
+
+## 3. Object-Oriented Analysis
+- Document your **initial object-oriented analysis** using **CRC (Class-Responsibility-Collaborator) cards**.
+- Focus on the **most important anticipated classes**, their **responsibilities**, and **collaborators**.
+- Provide **easily accessible links** to these documents in the **Wiki section** of your project (set up in Part 1).
+
+---
+
+## 4. Tool Use
+- **Regular and consistent use of GitHub** by all team members is required.
+- Use GitHub to:
+  - **Share files** for the project deliverables.
+  - **Effectively track issues** and manage tasks.
+- **Meeting Notes**:
+  - Maintain notes for **all meetings** involving team members (including meetings with assigned TAs).
+  - Compile and publish these notes in the **Project Wiki**.
 
 ---
 # Table of Contents
