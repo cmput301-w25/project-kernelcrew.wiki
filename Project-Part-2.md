@@ -1,3 +1,6 @@
+This project phase focuses on refining requirements, applying object-oriented analysis and design, and prototyping a user interface. Key deliverables include a structured product backlog with user stories, UI mockups with storyboard sequences, and an initial object-oriented analysis using CRC cards. Teams must use GitHub for collaboration, tracking issues, and managing milestones, ensuring at least 40% of tasks are planned for completion by the halfway checkpoint. Regular meetings and documentation are required, with notes published in the project Wiki. Continuous feedback from TAs is encouraged to refine deliverables and ensure alignment with project goals.
+
+---
 
 # Table of Contents
 - [Project Part Two Milestone](https://github.com/cmput301-w25/project-kernelcrew/milestone/1)
