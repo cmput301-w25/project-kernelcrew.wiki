@@ -15,6 +15,7 @@
  - [Project Part Three](https://github.com/cmput301-w25/project-kernelcrew/milestone/2)
      - [(INTERNAL) Dev Guide](https://github.com/cmput301-w25/project-kernelcrew/wiki/Internal-Dev-Guide)
      - [JavaDocs](https://cmput301-w25.github.io/project-kernelcrew/)
+     - [UML](https://github.com/cmput301-w25/project-kernelcrew/wiki/UML-for-Project-Part-3)
 
 
  - [Project Part Four](https://github.com/cmput301-w25/project-kernelcrew/milestone/3)
