@@ -209,7 +209,6 @@ package "com.kernelcrew.moodapp.data" {
 
 # UI Classes UML:
 ![image](https://github.com/user-attachments/assets/225d51aa-28a6-4ddc-9695-62304fefd24f)
-
 '''
 @startuml
 package "com.kernelcrew.moodapp.ui" {
