@@ -1,5 +1,3 @@
-# Welcome to the Kernel Crew's wiki!
-
 ### Current Milestone
 - **Milestone:** Project Part Three
 - **Due Date:** Monday, March 10th 2025
