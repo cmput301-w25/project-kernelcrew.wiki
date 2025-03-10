@@ -1,6 +1,6 @@
-# Project Deliverables
+## Project Deliverables
 
-## 1. Product Backlog
+### 1. Product Backlog
 Form the initial partial user stories into a backlog of the product's requirements. These requirements should be created as sub-issues of the User Story issues and set up in the Issues tab for Part 1. 
 
 For each user story and its requirements:
@@ -17,26 +17,23 @@ Additionally:
 
 ---
 
-## 2. User Interface Mockups and Storyboard Sequences
+### 2. User Interface Mockups and Storyboard Sequences
 - Diagram the layout of the **main user interface** and **major dialogs**, with comments describing the important elements.
 - Diagram **storyboard sequences** that depict user interactions with the application.
 - Show transitions between different states of the UI, caused by user inputs.
 - Within the diagrams, reference the **relevant requirements**.
 - Ensure that **all requirements** are convincingly covered in the diagrams.
 
-### Recommended Tool:
-We strongly recommend using **[Figma](https://www.figma.com/)** for this task.
-
 ---
 
-## 3. Object-Oriented Analysis
+### 3. Object-Oriented Analysis
 - Document your **initial object-oriented analysis** using **CRC (Class-Responsibility-Collaborator) cards**.
 - Focus on the **most important anticipated classes**, their **responsibilities**, and **collaborators**.
 - Provide **easily accessible links** to these documents in the **Wiki section** of your project (set up in Part 1).
 
 ---
 
-## 4. Tool Use
+### 4. Tool Use
 - **Regular and consistent use of GitHub** by all team members is required.
 - Use GitHub to:
   - **Share files** for the project deliverables.
