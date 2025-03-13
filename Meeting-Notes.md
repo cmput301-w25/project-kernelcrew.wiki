@@ -13,7 +13,7 @@
 | Aditya    | ✅/❌           |                |
 | Taha      | ✅/❌           |                |
 | Anton     | ✅/❌           |                |
-| Aiden     | ✅/❌           |                |
+| Aidan     | ✅/❌           |                |
 | Siddhant  | ✅/❌           |                |
 | James     | ✅/❌           |                |
 
