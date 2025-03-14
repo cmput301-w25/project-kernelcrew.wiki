@@ -44,14 +44,6 @@
 
 ---
 
-## 🎯 **Action Items**
-| Task       | Assigned To | Due Date    | Status (⏹️/⏳/✅)                      |
-|------------|-------------|-------------|---------------------------------------|
-| [Task #1]  | [Person]    | YYYY-MM-DD  | Not Started / In Progress / Completed |
-| [Task #2]  | [Person]    | YYYY-MM-DD  | Not Started / In Progress / Completed |
-
----
-
 ## 🚀 Next Steps  
 - [Next Meeting Date/Time]  
 - [Follow-ups for next meeting]  
@@ -726,5 +718,79 @@ For docs:
 
 ## 🚀 Next Steps  
 - Next Meeting: [Maybe Monday/Tuesday, or directly Thursday lab](https://www.when2meet.com/?29465255-LGTQP)  
+
+---
+
+
+
+
+# 📝 Meeting Notes/Minutes (Teem Meet with Krish)
+
+**📅 Date:** 2025-03-13 \
+**⏰ Time:** 17:06 - 18:01 \
+**📍 Location/Platform:** In-person \
+**👤 Facilitator:** Aditya
+
+---
+
+## 👥 Attendance
+| Name      | Present (✅/❌) | Notes          |
+|-----------|----------------|----------------|
+| Aditya    | ✅             |                |
+| Taha      | ✅             |                |
+| Anton     | ✅             |                |
+| Aidan     | ✅             |                |
+| Siddhant  | ✅             |                |
+| James     | ✅             |                |
+
+
+---
+
+## 📌 Agenda  
+- PP3 feedback  
+- fix PP3 bugs  
+- PP4 todo  
+
+---
+
+## 🗣 Key Discussions  
+### 🔹 **PP3 feedback**  
+- More Comments  
+- Make the other user profile working  
+photo
+
+### 🔹 **PP3 demo** - Changes Requested:  
+- Mood type, mood sort, combine categories for extensive filtering  
+- Clicking location should go to mood detail  
+- View details should show other users’ moods(view other profile page)  
+- Shouldn’t be able to edit other people’s mood details  
+- Display owner of mood for both mood details, home feed pages  
+- Expand the mood feed(better UI, animation)  
+- Display the currently signed-in profile(remove from home feed, display properly on profile page)  
+- Add authentication for user edits(keep edit mood, view profile button in one - display acc. to mood ownership)  
+- Implement maps for P4(and add open animation - from both edit mood, log mood)  
+- Follow users page  
+- Store comments as arrays inside mood objects(modify existing photo implementation), add a new field for comments on log mood page  
+- Show who authored each comment(both edit, log page)  
+- Allow users to pick a time for an event on log/create mood page(e.g., log a mood from two days ago)  
+- Instead of navigating to an activity, expand it into a full-screen dialog  
+- ARRAY DICT, ARRAYS OF ARRAYS HINT - for image storage in firebase  
+- WOW FACTOR???  
+     - GOOD UI  
+     - LIKE SPOTIFY WRAPPED (FAR FETCHED)  
+- Consistent design language across the app (breathing UI effect, minor hue or pulse animations)  
+
+
+
+---
+
+## ✅ Decisions Made  
+ - Fill feedback form for P3  
+
+---
+
+## 🚀 Next Steps  
+ - assign yourself, Complete all/most of the tasks by sunday/max next wednesday  
+ - next meeting on tuesday  
 
 ---
