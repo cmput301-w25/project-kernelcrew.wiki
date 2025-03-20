@@ -794,3 +794,97 @@ photo
  - next meeting on tuesday  
 
 ---
+
+
+
+# 📝 Meeting Notes/Minutes (Meeting with Krish)
+
+**📅 Date:** 2025-03-20 \
+**⏰ Time:** 17:06 - HH:MM \
+**📍 Location/Platform:** In-person \
+**👤 Facilitator:** Aditya
+
+---
+
+## 👥 Attendance
+| Name      | Present (✅/❌) | Notes          |
+|-----------|----------------|----------------|
+| Aditya    | ✅             |                |
+| Taha      | ✅             |                |
+| Anton     | ✅             |                |
+| Aidan     | ✅             |                |
+| Siddhant  | ✅             |                |
+| James     | ✅             |                |
+
+
+---
+
+## 📌 Agenda  
+- PP4 updates
+
+---
+
+## 🗣 Key Discussions  
+### 🔹 **General**  
+- Make the UML again for PP4. UML needs fixing immediately. Don't autogenerate  
+- User isn't connected to anything. It is being used by other stuff  
+- Pushed to main commenting has bugs  
+- Search hasn't been implemented  
+- Location not working right now  
+- Most of the stuff is complete  
+
+### 🔹 **Taha**  
+- Filters UI  
+  - For next week Taha: Filter are done  
+  - WOW factor, create moods when mood selected the color for the app is going to change, for now only create moods  
+  - Local storage can be accessed so store the previous selected mood and propagate it to the entire app (mood happy -> everywhere app)  
+
+### 🔹 **Anton**  
+- Map  
+  - Not much work this week  
+  - map will be displayed/expanded from mini map to bigger map screen(animation)  
+  - Krish: Complete map by next thursday meeting  
+
+### 🔹 **James**  
+- Comments feature done  
+  - Krish: make the api running as fast as possible  
+
+### 🔹 **Siddhant**  
+- Krish: dont do the request stuff (like insta per se) still show the public moods  
+- Krish: No private/public thing; by default everyone can see all public moods on the other user profile page  
+- Krish: Homepage - only show the moods of people you follow  
+- Krish: debug the follower, following count  
+
+### 🔹 **Aditya**  
+- Krish: hide photo/location if not added on mood details  
+- Dont need to add search in the mood history  
+- Like taha get summary  
+- Reuse filters of taha  
+- Maybe find a way to incorporate the name of the user in the home feed (string of the user, not button) a way to tell the ownership in  
+
+### 🔹 **Aidan**  
+- Working on the camera stuff  
+- Private/public events to be displayed  
+
+---
+
+## ✅ Decisions Made  
+- UML for PP4 will be redone manually (no autogenerate)  
+- Public moods are visible by default; no private/public toggle  
+- Homepage feed shows moods only from followed users  
+- Hide photo/location if not added on mood details  
+- No search feature in mood history  
+
+---
+
+## 🚀 Next Steps  
+- **Next Meeting Date/Time:** Next Thursday meeting  
+- **Follow‑ups for next meeting:**  
+  - Taha: Finish filters UI & mood‑color feature  
+  - Krish: Complete map animation; debug follower counts; optimise comments API; implement visibility logic; hide missing details  
+  - Anton: Support map expansion  
+  - James: Ensure comments API performance  
+  - Aditya: Incorporate username in feed  
+  - Aidan: Display private/public events  
+
+---
