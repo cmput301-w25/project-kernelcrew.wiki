@@ -800,7 +800,7 @@ photo
 # 📝 Meeting Notes/Minutes (Meeting with Krish)
 
 **📅 Date:** 2025-03-20 \
-**⏰ Time:** 17:06 - HH:MM \
+**⏰ Time:** 17:06 - 17:42 \
 **📍 Location/Platform:** In-person \
 **👤 Facilitator:** Aditya
 
