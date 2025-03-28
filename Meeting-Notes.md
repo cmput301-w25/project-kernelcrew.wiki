@@ -835,3 +835,82 @@ photo
   - Aidan: Display private/public events  
 
 ---
+
+
+
+# 📝 Meeting Notes/Minutes (Meeting Notes Template)
+
+**📅 Date:** 2025-03-27 \
+**⏰ Time:** 17:41 - 18:15 \
+**📍 Location/Platform:** In-person \
+**👤 Facilitator:** Aditya
+
+---
+
+## 👥 Attendance
+| Name      | Present (✅/❌) | Notes          |
+|-----------|----------------|----------------|
+| Aditya    | ✅             |                |
+| Taha      | ✅             |                |
+| Anton     | ✅             |                |
+| Aidan     | ✅             |                |
+| Siddhant  | ✅             |                |
+| James     | ✅             |                |
+
+
+---
+
+## 📌 Agenda  
+- PP4 Feedback
+- Teammates' work Final Review
+
+---
+
+## 🗣 Key Discussions  
+### 🔹 **General**  
+- Remove/Dont Remove “generic mood app”  
+- Merge all (buggy) branches into main, then branch off for bugs from that updated main and then create a PR for those bugs  
+- Write comments throughout the code  
+- Remove “...” button, “back” button on home feed page  
+- Change “Moodable” to some symbol/logo to make the UI look better  
+- Manual run through of the app  
+- Make the demo funny (suggestion)  
+
+### 🔹 **Aditya**  
+- Add @ before username on home feed page  
+- Display peach background  
+- Work on the preselected color themes feature for UI (WOW Factor)  
+- Complete the moods, follower, following display on other user profile page  
+
+### 🔹 **Siddhant**  
+- Do UML  
+
+### 🔹 **Anton**  
+- Mooticon on map  
+- Distinct colors/custom markers on map  
+- Filters on map (from homepage) (more filters are good, but ~2-3 filters is acceptable)  
+- Display what filters are selected (on map page)  
+- Make the search radius (in km) variable (preferably)  
+- Maps should only show the moods of people I follow  
+
+### 🔹 **James**  
+- Comments bug fix (on main, “failed to load comments” bug)  
+
+### 🔹 **Taha**  
+- Change “Reason” to “Moods” on home feed page (just 1 word change)  
+
+---
+
+## ✅ Decisions Made  
+- Merge all buggy branches into main before branching off for bug fixes  
+- Remove the “...” and “back” button from the home feed page  
+
+---
+
+## 🚀 Next Steps  
+- Follow-ups for next meeting  
+  - Manual app run-through  
+  - Finalize whether to remove “generic mood app” label  
+  - Progress check on individual tasks (UML, map filters, color themes, etc.)  
+
+---
