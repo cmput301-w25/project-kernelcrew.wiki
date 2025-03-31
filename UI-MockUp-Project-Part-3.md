@@ -10,26 +10,8 @@ Update UI MockUp for Project Part3
 
 # Home Feed
 
-<img width="357" alt="image" src="https://github.com/user-attachments/assets/d1116bfd-9339-4e78-84ce-5d6d6bb0e5a0" />
-<img width="357" alt="image" src="https://github.com/user-attachments/assets/fc5a247d-6076-4197-83f7-0e7943d515b4" />
-
-# Log Mood
-
-<img width="357" alt="image" src="https://github.com/user-attachments/assets/d0437b19-ada0-4e07-a201-41323c6b6301" />![image]<img width="357" alt="image" src="https://github.com/user-attachments/assets/dd192992-f241-48ab-940a-49b66b6e191e" />
-
-## Add an image from my gallery
-
-<img width="357" alt="image" src="https://github.com/user-attachments/assets/91f4ea31-3e00-4ee9-9603-975528d613b3" />
-<img width="357" alt="image" src="https://github.com/user-attachments/assets/88117173-c5c1-4c02-92da-64dd4c85e1e2" />
-<img width="357" alt="image" src="https://github.com/user-attachments/assets/49b97d97-482c-482a-809d-64335c8e9484" />
-
-
-## Take a picture
-
-<img width="357" alt="image" src="https://github.com/user-attachments/assets/a2ff5637-c911-4c5e-8090-8c58c998eb7a" />
-<img width="355" alt="image" src="https://github.com/user-attachments/assets/085758b8-63b1-4aa2-8add-345e8e26804a" />
-
-## No location
+![image](https://github.com/user-attachments/assets/65a6bc34-732a-43e0-9304-3a7cc501c15e)
+![image](https://github.com/user-attachments/assets/f4f9c783-b143-4001-bcf6-f37dbb749b2f)
 
 
 # Mood Details
@@ -46,9 +28,10 @@ Update UI MockUp for Project Part3
 ![image](https://github.com/user-attachments/assets/108e3a08-08d5-4dcf-b69e-dbe5f4d934ff)
 
 
+# Log Mood
 
-
-
+![image](https://github.com/user-attachments/assets/9ce6da12-3944-486c-b182-fb5592a3e69b)
+![image](https://github.com/user-attachments/assets/39a12d1f-0fdd-47a6-933b-3b60399e07a1)
 
 
 
