@@ -22,6 +22,7 @@
 
 
 # Creating a Mood Event
-
 ![Frame 4](https://github.com/user-attachments/assets/73f69aed-04d1-4ddc-a343-15ec27a086fa)
 
+# Edit a Mood Event
+![Frame 5](https://github.com/user-attachments/assets/879d51a5-f801-4658-a880-f85a3e13b35f)
