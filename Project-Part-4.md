@@ -1,3 +1,9 @@
+**TODO List**:
+- [ ] Regenerate JavaDocs and commit into main
+- [ ] Finish UML Class Diagram
+- [ ] Upload UML Class Diagram to the Wiki
+- [ ] Update UI Mockups and Storyboards
+
 Table of Contents
 - [UI Mockups and Storyboards](https://github.com/cmput301-w25/project-kernelcrew/wiki/UI-MockUp-Project-Part-3)
 - [UML Class Diagrams](https://github.com/cmput301-w25/project-kernelcrew/wiki/UML-for-PP4)
