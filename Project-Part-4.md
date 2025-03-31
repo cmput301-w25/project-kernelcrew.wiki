@@ -5,6 +5,7 @@
 - [ ] Update UI Mockups and Storyboards
 
 Table of Contents
-- [UI Mockups and Storyboards](https://github.com/cmput301-w25/project-kernelcrew/wiki/Project-Part-4-UI-Storyboard-Sequence)
+- [Storyboard Sequences](https://github.com/cmput301-w25/project-kernelcrew/wiki/Project-Part-4-UI-Storyboard-Sequence)
+- [UI Mockups]
 - [UML Class Diagrams](https://github.com/cmput301-w25/project-kernelcrew/wiki/UML-for-Project-Part-4)
 - [JavaDocs (latest)](https://cmput301-w25.github.io/project-kernelcrew/)
