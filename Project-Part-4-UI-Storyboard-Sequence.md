@@ -1,7 +1,7 @@
-## Sign in/up Sequence
+# Sign in/up Sequence
 ![image](https://github.com/user-attachments/assets/35d91224-2f79-41cd-86d3-0f981bb50d69)
 
-## Lower Bar Navigation
+# Lower Bar Navigation
 
 # Home Feed
 ## Navigation 
