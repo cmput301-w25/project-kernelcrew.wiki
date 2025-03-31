@@ -1,14 +1,55 @@
-Update UI MockUp for Project Part3
-
 # Initial Screen: Sign-In, Sign-Up
 
-<img width="318" alt="image" src="https://github.com/user-attachments/assets/5468ec33-f876-465f-a42d-0cf9df2c8cd4" />
 
-![image](https://github.com/user-attachments/assets/46c56f43-1553-4622-a84c-79d75ca21f55)
+<img width="366" alt="image" src="https://github.com/user-attachments/assets/df55bdd2-a42b-4fe7-9d24-11bcd0ed03dc" />
 
-![image](https://github.com/user-attachments/assets/ace3a027-5782-454a-bba1-5549d170312b)
+<img width="366" alt="image" src="https://github.com/user-attachments/assets/9922b81b-8dc0-4a07-ad2c-a63b1c122bec" />
 
 # Home Feed
+
+## "Date Posted" Filter
+
+<img width="366" alt="image" src="https://github.com/user-attachments/assets/2c24160d-79aa-4bd9-b9e0-af1e7025c73d" />
+
+## Pressing "Show Filter Summary"
+
+<img width="366" alt="image" src="https://github.com/user-attachments/assets/6d26d4f4-544f-4da1-9e59-b9c61aa0165a" />
+
+## "Emotion" Filter
+
+<img width="366" alt="image" src="https://github.com/user-attachments/assets/ec59f5a4-7413-418e-95ed-857c2c803660" />
+
+## "Location" Filter
+
+<img width="366" alt="image" src="https://github.com/user-attachments/assets/ddd6581e-aa9d-48e9-9160-dae1871b6644" />
+
+## Using "Search" filter and searching for mood events with reason "fff"
+
+<img width="366" alt="image" src="https://github.com/user-attachments/assets/adbc6e79-155e-4fe5-addd-64f6179de386" />
+
+## Mood events with the reason of "fff" show up
+
+<img width="366" alt="image" src="https://github.com/user-attachments/assets/3924cc32-2181-43bd-a5bf-cd88c3c63d35" />
+
+
+
+## "Users" Filter - Shows all users
+
+<img width="366" alt="image" src="https://github.com/user-attachments/assets/8eb9f9eb-17ca-4725-be76-da796d0b8549" />
+
+
+
+## Pressing on a user after using "Users" filter
+
+<img width="366" alt="image" src="https://github.com/user-attachments/assets/71ff4746-6e9f-4931-8166-4bc468da2974" />
+
+## Follow Request Sent
+
+<img width="366" alt="image" src="https://github.com/user-attachments/assets/8a0fc2b0-2957-473f-8d37-3ced91c34035" />
+
+## Using "Search" filter and searching for usernames starting with string "adi"
+
+<img width="366" alt="image" src="https://github.com/user-attachments/assets/6673334f-0f6b-4d54-a5e3-3a6411410d9a" />
 
 ## Home Feed with no moods added
 
@@ -18,110 +59,112 @@ Update UI MockUp for Project Part3
 
 <img width="355" alt="image" src="https://github.com/user-attachments/assets/aebc7b8f-f627-4d84-90e7-15cc8a8ee417" />
 
-
 ## Home Feed with many moods added
 
 <img width="357" alt="image" src="https://github.com/user-attachments/assets/fc5a247d-6076-4197-83f7-0e7943d515b4" />
 
 # Log Mood
 
-## Add an emotion and a reason
+## Add an emotion, social situation, reason, and a time/date
 <img width="355" alt="image" src="https://github.com/user-attachments/assets/a9bb9914-1f37-45de-9fc6-07a1f8a93c1e" />
 
 ## Add an Image
 <img width="355" alt="image" src="https://github.com/user-attachments/assets/7ea20189-9c16-42a2-8035-bb7dbea64e43" />
 
 
-## Add an image from my gallery
+### Add an image from my gallery
 
 <img width="357" alt="image" src="https://github.com/user-attachments/assets/91f4ea31-3e00-4ee9-9603-975528d613b3" />
 <img width="357" alt="image" src="https://github.com/user-attachments/assets/88117173-c5c1-4c02-92da-64dd4c85e1e2" />
 <img width="355" alt="image" src="https://github.com/user-attachments/assets/73017978-203e-4ce7-b77f-1b13d0cd1adb" />
 
 
-## Take a picture
+### Take a picture
 
 <img width="357" alt="image" src="https://github.com/user-attachments/assets/a2ff5637-c911-4c5e-8090-8c58c998eb7a" />
 <img width="355" alt="image" src="https://github.com/user-attachments/assets/085758b8-63b1-4aa2-8add-345e8e26804a" />
 <img width="355" alt="image" src="https://github.com/user-attachments/assets/e8501b15-9f19-4424-8ba0-7b3fa273e598" />
 
-## Remove an image
+### Remove an image
 
 <img width="355" alt="image" src="https://github.com/user-attachments/assets/044523e9-4fd2-485e-a8c6-60e0c766f423" />
 
-## No location added yet
+## Location (none added yet)
 
 <img width="355" alt="image" src="https://github.com/user-attachments/assets/922d50de-e64c-4c4a-a24a-3de4db505666" />
 
-## Add a location (Hint to move around the map appears)
+### Add a location (Hint to move around the map appears)
 <img width="355" alt="image" src="https://github.com/user-attachments/assets/c97e730c-2307-479c-8cda-0b8671aed4cb" />
 
-## Hint to move around the map disappears after a few seconds
+### Hint to move around the map disappears after a few seconds
 <img width="355" alt="image" src="https://github.com/user-attachments/assets/be5fdf4e-3652-4248-91f9-d66b3e39692a" />
 
-## Custom location by moving around the map
+### Custom location by moving around the map
 <img width="355" alt="image" src="https://github.com/user-attachments/assets/8126b43c-fa4d-4e03-b4cf-6a951f8217ca" />
 
-## Remove a location
+### Remove a location
 <img width="355" alt="image" src="https://github.com/user-attachments/assets/9da98b85-6e48-44c1-bfed-f6c80ac93791" />
 
 ## Submit the mood with either private (no one can see my mood) or public (others can see my mood) visibility
 
 <img width="355" alt="image" src="https://github.com/user-attachments/assets/40508568-ccdb-4b5f-be5b-5577bb5e767b" />
 
+# Mood Map
 
-
-# Mood Details
-
-![image](https://github.com/user-attachments/assets/56a31f72-ee56-4df4-98db-30fd3b50ade7)
-
-![image](https://github.com/user-attachments/assets/90fb0be5-d806-4fd7-b82e-a0b3e093ea23)
-
-## Edit Mood
-![image](https://github.com/user-attachments/assets/f5d626ab-278f-4691-9ba8-cb293159c301)
-![image](https://github.com/user-attachments/assets/f6775329-04ac-45ce-900c-59a058f82790)
-
-## Delete Mood
-![image](https://github.com/user-attachments/assets/108e3a08-08d5-4dcf-b69e-dbe5f4d934ff)
+<img width="366" alt="image" src="https://github.com/user-attachments/assets/a45e2e84-f877-4a81-8d44-7eee1b8d3c0a" />
 
 
 
+# Mood Details (navigate to either edit or delete mood screens through buttons)
+
+<img width="355" alt="image" src="https://github.com/user-attachments/assets/4bb9cd3e-20af-4067-99f4-e2174423cdfd" />
+
+<img width="355" alt="image" src="https://github.com/user-attachments/assets/185722af-826b-4102-9483-b21eda53a139" />
+
+# Edit Mood
+
+<img width="355" alt="image" src="https://github.com/user-attachments/assets/b8bc8dc9-f214-4057-9a61-97b64914bfda" />
+
+<img width="355" alt="image" src="https://github.com/user-attachments/assets/c65b6828-9f11-4096-a28e-5d1ec5a7a32c" />
+
+# Delete Dialog
+<img width="355" alt="image" src="https://github.com/user-attachments/assets/a6fb1897-7084-4acd-9569-40aa6b5996b4" />
 
 
+# Mood History (filters are the same as in homefeed)
+
+<img width="366" alt="image" src="https://github.com/user-attachments/assets/13cb5b18-628a-4923-9d5d-10dc6b9cfa10" />
+<img width="366" alt="image" src="https://github.com/user-attachments/assets/9e717981-bda3-43d6-901d-6b2ef47d8195" />
 
 
+# My Profile
 
-# Profile Page
+<img width="355" alt="image" src="https://github.com/user-attachments/assets/64b9e982-735d-4f60-8dd8-a1d6c40064f5" />
+
+## Following
+
+<img width="366" alt="image" src="https://github.com/user-attachments/assets/4fe22b43-7abb-43c8-90f5-017931b20bab" />
+
+## Followers
+
+<img width="366" alt="image" src="https://github.com/user-attachments/assets/357a4264-15cb-4cc7-a707-555a78235da6" />
+
+## Clicking on a user in "Following" or "Followers"
+
+<img width="366" alt="image" src="https://github.com/user-attachments/assets/09924346-face-453a-923f-24afc01d6907" />
 
 
-<img width="315" alt="image" src="https://github.com/user-attachments/assets/cc0c081a-a251-4a24-a2c9-0478bdfb41a8" />
-<img width="304" alt="image" src="https://github.com/user-attachments/assets/aeed7bcd-03ba-4f8e-99a2-ead5af00aae6" />
-<img width="309" alt="image" src="https://github.com/user-attachments/assets/dfb7ec1b-4155-40c7-ab3d-609f1dc89c56" />
+## Follow Requests
 
+<img width="366" alt="image" src="https://github.com/user-attachments/assets/0975e6bb-acd2-440e-9df9-a0a8bc0d4191" />
 
-## Mood History
+## Navigates back to Mood History
 
-![image](https://github.com/user-attachments/assets/b2c50602-8601-4cc7-b2b1-ab004748452a)
+<img width="366" alt="image" src="https://github.com/user-attachments/assets/791246b2-028c-445a-a61b-7f6bed5eccce" />
 
-## Location Request
+## Sign out
 
-![image](https://github.com/user-attachments/assets/ee71aa7f-70da-4762-b2ce-e1dd42dd3c71)
-
-## Storyboard Sequences
-
-<img width="544" alt="Screenshot 2025-03-10 at 4 57 22 PM" src="https://github.com/user-attachments/assets/d86a2c3b-1197-4675-8469-9be835b43257" />
-<img width="718" alt="Screenshot 2025-03-10 at 4 57 01 PM" src="https://github.com/user-attachments/assets/80cb4394-6bfb-40d6-aba2-66d44a687053" />
-![Screenshot 2025-03-10 at 4 56 56 PM (2)](https://github.com/user-attachments/assets/4b0daf02-d12f-4c20-8d7f-b2d19efe3d25)
-<img width="1440" alt="Screenshot 2025-03-10 at 4 56 56 PM" src="https://github.com/user-attachments/assets/4ec6aba8-8d67-42b4-8d3f-a3e398fbd48a" />
-<img width="644" alt="Screenshot 2025-03-10 at 4 56 34 PM" src="https://github.com/user-attachments/assets/f5c65847-625a-46d8-adfd-41d782b323ce" />
-<img width="581" alt="Screenshot 2025-03-10 at 4 56 00 PM" src="https://github.com/user-attachments/assets/fdcb4a97-f564-4a20-ad1e-59e4c1d6807f" />
-![Screenshot 2025-03-10 at 4 55 55 PM (2)](https://github.com/user-attachments/assets/2e9cc306-1653-4602-b12a-8c8753b78be2)
-<img width="1440" alt="Screenshot 2025-03-10 at 4 55 55 PM" src="https://github.com/user-attachments/assets/0f356414-8c66-47dd-b771-26f4c62b8e66" />
-![Screenshot 2025-03-10 at 4 55 19 PM (2)](https://github.com/user-attachments/assets/a4b29910-0d76-4c30-b6cd-9e6a619185d3)
-<img width="1440" alt="Screenshot 2025-03-10 at 4 55 19 PM" src="https://github.com/user-attachments/assets/4cc0300b-8a82-4a85-b0d7-d3c4961164fd" />
-<img width="689" alt="Screenshot 2025-03-10 at 4 54 57 PM" src="https://github.com/user-attachments/assets/f1a4ce87-2dfb-4f3e-a8a9-8123c3d7ec00" />
-<img width="695" alt="Screenshot 2025-03-10 at 4 54 15 PM" src="https://github.com/user-attachments/assets/1103625e-169d-47c1-b911-3a478562faf8" />
-
+<img width="366" alt="image" src="https://github.com/user-attachments/assets/a2179fe9-b392-4597-be07-c142c103fa9a" />
 
 
 
