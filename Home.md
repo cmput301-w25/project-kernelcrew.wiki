@@ -6,8 +6,6 @@
   
 ---
 
-This wiki is a work in progress so excuse the mess! Please look at the pages located on the sidebar, each project part has its own separate and viewable page with internal table of contents to help your viewing experience.
-
 Available documentation:
 - [Getting Started Instructions](https://github.com/cmput301-w25/project-kernelcrew/blob/main/docs/getting-started.md)
 - [Internal Developer Guide](https://github.com/cmput301-w25/project-kernelcrew/wiki/Internal-Dev-Guide)
