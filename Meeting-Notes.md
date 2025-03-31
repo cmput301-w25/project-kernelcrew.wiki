@@ -914,3 +914,71 @@ photo
   - Progress check on individual tasks (UML, map filters, color themes, etc.)  
 
 ---
+
+
+
+
+
+
+
+# 📝 Meeting Notes/Minutes (Meeting Notes Template)
+
+**📅 Date:** 2025-03-30 \
+**⏰ Time:** 18:00 - 19:12 \
+**📍 Location/Platform:** Online (Discord) \
+**👤 Facilitator:** Aditya
+
+---
+
+## 👥 Attendance
+| Name      | Present (✅/❌) | Notes          |
+|-----------|----------------|----------------|
+| Aditya    | ✅             |                |
+| Taha      | ✅             |                |
+| Anton     | ✅             |                |
+| Aidan     | ✅             |                |
+| Siddhant  | ✅             |                |
+| James     | ✅             |                |
+
+---
+
+## 📌 Agenda  
+- Merging of last remaining branches  
+- Fix and address bugs  
+- UML and other non-code related tasks  
+
+---
+
+## 🗣 Key Discussions  
+### 🔹 **Team Overview**  
+- **Summary:** The team discussed finishing all merges by 10am tomorrow and reviewed the overall to-do list, including running tests, fixing bugs, going through all GitHub issues/user stories, and completing location filtering and search.  
+- **Key Takeaways:** Immediate focus on merging and addressing code quality and functionality issues before the deadline.
+
+### 🔹 **Individual Responsibilities**  
+- **Aidan:** Merge in Taha's branch, add the ability for users to change date/time on create mood, and write a series of tests.  
+- **Sid:** Work on UML, implement tests for Follow Request, and develop UI mockups along with sequences once tasks are completed.  
+- **Anton:** Create UI mockups, design storyboard sequences, implement tests for location functionality, and add a label to indicate location selection in create/edit mood.  
+- **James:** Go through all eClass stories/requirements to ensure completeness, finish tests for commenting, and develop tests for the map feature.  
+- **Taha:** Available after 12 tomorrow; work on JavaDocs and address the GitHub issue [#267](https://github.com/cmput301-w25/project-kernelcrew/issues/267).  
+- **Aditya:** Focus on working on the Follow Requests Test, continue UML efforts, and potentially fix the UI error in PR #259.
+
+---
+
+## ✅ Decisions Made  
+- Finish all merges by 10am tomorrow.
+
+---
+
+## 🚀 Next Steps  
+- Complete tests, fix bugs, review all GitHub issues/user stories, and finish location filtering and search.  
+- Aidan to merge Taha's branch, enable date/time changes on mood creation, and write tests.  
+- Sid to work on UML, implement tests for Follow Request, and create UI mockups with task sequences.  
+- Anton to develop UI mockups, storyboard sequences, execute tests for location functionality, and add a location selection label in create/edit mood.  
+- James to verify eClass requirements, complete tests for commenting, and develop tests for map functionality.  
+- Taha to work on JavaDocs after 12 tomorrow and address the related GitHub issue.  
+- Aditya to work on Follow Requests Test, UML, and possibly fix the UI error in PR #259.
+
+---
+
+## 📎 References  
+- [GitHub Issue #267](https://github.com/cmput301-w25/project-kernelcrew/issues/267)
