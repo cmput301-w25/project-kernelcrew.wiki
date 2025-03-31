@@ -921,7 +921,7 @@ photo
 
 
 
-# 📝 Meeting Notes/Minutes (Meeting Notes Template)
+# 📝 Meeting Notes/Minutes (Online Team Meeting)
 
 **📅 Date:** 2025-03-30 \
 **⏰ Time:** 18:00 - 19:12 \
