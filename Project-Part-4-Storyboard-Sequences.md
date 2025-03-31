@@ -2,6 +2,8 @@
 ![image](https://github.com/user-attachments/assets/35d91224-2f79-41cd-86d3-0f981bb50d69)
 
 # Lower Bar Navigation
+![image](https://github.com/user-attachments/assets/c09d1afe-9e4a-4eee-a545-1964506e370a)
+![image](https://github.com/user-attachments/assets/88691435-35d5-4897-abba-fa3e3f6fb12d)
 
 # Home Feed
 ## Navigation 
@@ -20,9 +22,12 @@
 
 ## Filtering mood history
 
-
 # Creating a Mood Event
 ![Frame 4](https://github.com/user-attachments/assets/73f69aed-04d1-4ddc-a343-15ec27a086fa)
 
 # Edit a Mood Event
 ![Frame 5](https://github.com/user-attachments/assets/879d51a5-f801-4658-a880-f85a3e13b35f)
+
+# Map
+![image](https://github.com/user-attachments/assets/df615601-4ef6-45ba-a1e3-f7bfc0de1ac1)
+
