@@ -158,7 +158,7 @@
 
 <img width="366" alt="image" src="https://github.com/user-attachments/assets/0975e6bb-acd2-440e-9df9-a0a8bc0d4191" />
 
-## Navigates back to Mood History
+## Navigate back to "Mood History" from "My Profile"
 
 <img width="366" alt="image" src="https://github.com/user-attachments/assets/791246b2-028c-445a-a61b-7f6bed5eccce" />
 
