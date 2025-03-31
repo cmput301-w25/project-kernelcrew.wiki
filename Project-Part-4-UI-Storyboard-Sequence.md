@@ -11,3 +11,5 @@
 ![image](https://github.com/user-attachments/assets/45f80aa7-488b-46ee-9984-c3a11e6c544a)
 ![image](https://github.com/user-attachments/assets/94dc5bb3-8742-43d2-adfe-f54034a0067a)
 
+# My Profile Page
+![image](https://github.com/user-attachments/assets/132b5060-a728-4328-a294-c58101bb2f5f)
