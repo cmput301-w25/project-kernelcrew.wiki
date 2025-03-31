@@ -13,3 +13,13 @@
 
 # My Profile Page
 ![image](https://github.com/user-attachments/assets/132b5060-a728-4328-a294-c58101bb2f5f)
+
+# Mood History
+## Navigation to mood details from mood history
+![mood_h_to_det](https://github.com/user-attachments/assets/0543fd1c-6831-40a9-96a4-c6c6f60c51a9)
+
+## Filtering mood history
+
+
+# Creating a Mood Event
+![create_mood_github](https://github.com/user-attachments/assets/1d1a6b65-72d6-4dac-9760-617c4292d3f4)
