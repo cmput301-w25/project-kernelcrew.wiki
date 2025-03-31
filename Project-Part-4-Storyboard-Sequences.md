@@ -22,4 +22,5 @@
 
 
 # Creating a Mood Event
-![create_mood_github](https://github.com/user-attachments/assets/1d1a6b65-72d6-4dac-9760-617c4292d3f4)
+![create_mood_github](https://github.com/user-attachments/assets/3b4ade9d-bfa1-4a18-9ca0-377f171d8b64)
+
