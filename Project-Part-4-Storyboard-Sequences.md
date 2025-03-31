@@ -3,7 +3,6 @@
 
 # Lower Bar Navigation
 ![image](https://github.com/user-attachments/assets/c09d1afe-9e4a-4eee-a545-1964506e370a)
-![image](https://github.com/user-attachments/assets/88691435-35d5-4897-abba-fa3e3f6fb12d)
 
 # Home Feed
 ## Navigation 
@@ -19,6 +18,7 @@
 # Mood History
 ## Navigation to mood details from mood history
 ![mood_h_to_det](https://github.com/user-attachments/assets/0543fd1c-6831-40a9-96a4-c6c6f60c51a9)
+![image](https://github.com/user-attachments/assets/88691435-35d5-4897-abba-fa3e3f6fb12d)
 
 ## Filtering mood history
 
