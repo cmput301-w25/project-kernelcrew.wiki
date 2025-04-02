@@ -1,9 +1,7 @@
-### Current Milestone
-- **Milestone:** Project Part Four
-- **Due Date:** Monday, March 31st 2025
-- **Status:** In Progress
-- **Subpage:** [Take Me There](https://github.com/cmput301-w25/project-kernelcrew/wiki/Project-Part-4)
-  
+**This project has been completed and will soon be archived 🎉.**
+
+All credits are due to the respective code owners. Please refer to the [licence](https://github.com/cmput301-w25/project-kernelcrew/blob/main/LICENSE.md) when utilizing code in this project. All guides and information in this wiki is open source and placed as a demo of what this project achieved.
+
 ---
 
 Available documentation:
